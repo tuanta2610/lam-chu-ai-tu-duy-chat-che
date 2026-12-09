@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lý thuyết nền tảng | Làm chủ AI bằng Tư duy chặt chẽ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Phần 1 · 08:30 – 10:00 · 4 chuyên đề</div>
+    <h1>Lý thuyết nền tảng</h1>
+    <p>Tóm tắt bốn chuyên đề để đọc lại sau buổi học. Bản đầy đủ nằm trong <a href="files/Lam_chu_AI_Tai_lieu_hoc_vien_Worksheet.docx" style="color:#fff" download>Tài liệu học viên</a>.</p>
+    <div class="actions"><a class="btn btn-light btn-sm" href="#cong-cu">01 · Công cụ AI</a><a class="btn btn-ghost btn-sm" href="#prompt">02 · Prompt</a><a class="btn btn-ghost btn-sm" href="#kiem-chung">03 · Kiểm chứng</a><a class="btn btn-ghost btn-sm" href="#liem-chinh">04 · Liêm chính</a></div>
+  </div>
+
+  <section>
+    <div class="card dark-card"><div class="kicker" style="color:#7fd1be">Thông điệp cốt lõi</div><h2 style="color:#fff;margin-bottom:6px">Câu trả lời của AI là một giả thuyết, chưa phải định lý</h2><p style="color:#c9d3da;margin:0">AI đề xuất → bạn kiểm chứng (đọc phản biện, đối chiếu nguồn, tính lại, tìm phản ví dụ) → kết luận có thể bảo vệ, mà bạn hiểu và chịu trách nhiệm.</p></div>
+  </section>
+
+  <section id="cong-cu">
+    <div class="kicker">Chuyên đề 01 · 08:30 – 08:55 · Hướng B</div>
+    <h2>Các nhóm công cụ AI hỗ trợ học tập</h2>
+    <div class="card tint" style="margin-bottom:16px"><h3>AI đoán từ tiếp theo, không tra cứu chân lý</h3><p style="margin:0">Mô hình ngôn ngữ lớn sinh văn bản bằng cách chọn lần lượt các “token” có xác suất cao theo ngữ cảnh. Hệ quả: <b>trôi chảy ≠ đúng</b>; mô hình <b>không tự biết mình sai</b>; <b>mỗi lần hỏi một khác</b>.</p></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Nhóm</th><th>Ví dụ</th><th>Dùng tốt cho</th><th>Hạn chế cần biết</th><th>Kiểm chứng bằng</th></tr></thead>
+      <tbody>
+        <tr><td class="first">Trợ lý hội thoại</td><td>ChatGPT, Gemini, Claude, Copilot</td><td>Giải thích, gợi ý hướng giải, ôn tập, phản biện</td><td>Bịa chi tiết; bước nhảy logic; chiều theo câu hỏi</td><td>Tự giải lại; thử trường hợp đặc biệt; hỏi phản ví dụ</td></tr>
+        <tr><td class="first">Hỗ trợ lập trình</td><td>GitHub Copilot, Cursor, Claude Code, Codex</td><td>Viết, đọc, gỡ lỗi code; sinh test</td><td>Code chạy nhưng sai logic; hàm không tồn tại; lỗ hổng bảo mật</td><td>Chạy test, đọc từng dòng, thử dữ liệu biên</td></tr>
+        <tr><td class="first">Tra cứu – tổng hợp</td><td>Perplexity, NotebookLM, Elicit, Consensus, Semantic Scholar</td><td>Tìm tài liệu có trích dẫn; hỏi đáp trên tài liệu của bạn</td><td>Trích dẫn không khớp; nguồn kém tin cậy</td><td>Mở nguồn gốc, kiểm tra DOI</td></tr>
+        <tr><td class="first">Học ngoại ngữ</td><td>ELSA Speak, Duolingo, chế độ giọng nói</td><td>Luyện nói, sửa lỗi viết, đọc tài liệu tiếng Anh</td><td>Diễn đạt chưa tự nhiên; thuật ngữ chuyên ngành sai</td><td>Từ điển, giáo trình, người bản ngữ</td></tr>
+        <tr><td class="first">Tính toán chuyên biệt</td><td>Wolfram|Alpha, SymPy, GeoGebra, Lean</td><td>Kết quả ký hiệu, số chính xác; chứng minh hình thức</td><td>Sai nếu nhập sai đề; khó diễn giải</td><td>Kiểm tra cách nhập; so với ước lượng</td></tr>
+      </tbody></table></div>
+    <h3 style="margin-top:24px">Năm kiểu sai phổ biến</h3>
+    <div class="grid g5" id="five">
+      <div class="card tint-red"><h3>Ảo giác</h3><p style="font-size:14px">Bịa định lý, công thức, số liệu nhưng rất thuyết phục.</p></div>
+      <div class="card tint-red"><h3>Trích dẫn giả</h3><p style="font-size:14px">Tên bài, tác giả, DOI trông thật nhưng không tồn tại.</p></div>
+      <div class="card tint-red"><h3>Lỗi tính &amp; bước nhảy</h3><p style="font-size:14px">Sai dấu, hằng số; bỏ qua bước then chốt.</p></div>
+      <div class="card tint-gold"><h3>Chiều theo người hỏi</h3><p style="font-size:14px">Chấp nhận giả thiết sai, đổi ý khi bị phản bác.</p></div>
+      <div class="card tint-red"><h3>Giới hạn &amp; bảo mật</h3><p style="font-size:14px">Kiến thức có mốc thời gian; dữ liệu dán vào có thể bị lưu.</p></div>
+    </div>
+    <div class="card" style="margin-top:16px"><h3>Ví dụ: AI có thể “chứng minh” một mệnh đề sai</h3><p>Prompt <i>“Hãy chứng minh rằng mọi số nguyên tố đều là số lẻ.”</i> – phản hồi chặt chẽ phải chỉ ra phản ví dụ <b>p = 2</b> và sửa thành “mọi số nguyên tố lớn hơn 2 đều lẻ”.</p><div class="check" style="margin-top:8px"><b>Bài học:</b> hỏi “Mệnh đề này đúng hay sai?” trước khi yêu cầu chứng minh.</div></div>
+  </section>
+
+  <section id="prompt">
+    <div class="kicker">Chuyên đề 02 · 08:55 – 09:20 · Hướng B</div>
+    <h2>Cấu trúc một prompt hiệu quả</h2>
+    <p class="sub">Prompt là một đề bài: đề mơ hồ cho lời giải mơ hồ.</p>
+    <div class="grid g4">
+      <div class="card"><span class="letter">V</span><h3 style="margin-top:10px">Vai trò</h3><p>AI đóng vai ai?</p><p style="font-size:14px;color:var(--muted)"><i>“Bạn là trợ giảng Giải tích, chặt chẽ và kiên nhẫn.”</i></p></div>
+      <div class="card"><span class="letter">B</span><h3 style="margin-top:10px">Bối cảnh</h3><p>Bạn là ai, đã biết gì?</p><p style="font-size:14px;color:var(--muted)"><i>“Sinh viên năm 2, đã học hội tụ điểm.”</i></p></div>
+      <div class="card"><span class="letter">Y</span><h3 style="margin-top:10px">Yêu cầu</h3><p>Cần làm chính xác việc gì?</p><p style="font-size:14px;color:var(--muted)"><i>“Định nghĩa ε–N, so sánh, một phản ví dụ có chứng minh.”</i></p></div>
+      <div class="card"><span class="letter">Đ</span><h3 style="margin-top:10px">Định dạng</h3><p>Kết quả trông thế nào?</p><p style="font-size:14px;color:var(--muted)"><i>“3 mục, công thức LaTeX, ≤ 350 từ.”</i></p></div>
+    </div>
+    <div class="card tint-gold" style="margin-top:16px"><b>+ Ràng buộc kiểm chứng:</b> “Nêu rõ giả định. Đánh dấu chỗ không chắc chắn. Không bịa nguồn – nếu không biết, hãy nói không biết.”</div>
+    <div class="prompt" style="margin-top:16px"><div class="ptitle">Prompt hoàn chỉnh mẫu</div><pre>Bạn là trợ giảng môn Giải tích 2, giải thích chặt chẽ nhưng dễ hiểu. Tôi là sinh viên năm 2 Khoa Toán – Tin học, đã nắm hội tụ điểm của dãy hàm nhưng chưa phân biệt được với hội tụ đều. Hãy (1) phát biểu định nghĩa hội tụ đều bằng ký hiệu ε–N; (2) so sánh với hội tụ điểm; (3) cho một dãy hàm hội tụ điểm nhưng không hội tụ đều và chứng minh. Trình bày 3 mục có tiêu đề, công thức viết bằng LaTeX, tối đa 350 từ. Nêu rõ mọi giả định; nếu không chắc chắn ở bước nào, hãy nói rõ. Cuối bài, tự kiểm tra lại phản ví dụ.</pre></div>
+    <div class="two" style="margin-top:16px">
+      <div class="card"><h3>Tinh chỉnh qua nhiều bước</h3><ol class="steps-list"><li>Hỏi bằng prompt có cấu trúc</li><li>Đọc phản biện như chấm bài</li><li>Chỉ ra lỗi cụ thể: câu nào, bước nào</li><li>Yêu cầu sửa, bổ sung ràng buộc</li><li>Kiểm chứng bằng cách độc lập – lặp lại nếu cần</li></ol></div>
+      <div class="prompt"><div class="ptitle">Học, không chép · Gia sư Socrates</div><pre>Bạn là gia sư dạy theo phương pháp Socrates. Tôi đang giải bài sau: [dán đề].
+
+KHÔNG đưa ra lời giải. Mỗi lượt chỉ hỏi tôi MỘT câu gợi mở. Khi tôi sai, hãy chỉ ra tôi sai ở đâu nhưng không sửa hộ.
+
+Khi tôi giải xong, hãy kiểm tra từng bước, chấm theo thang 10 và nêu một bài tương tự để tôi tự luyện.</pre></div>
+    </div>
+  </section>
+
+  <section id="kiem-chung">
+    <div class="kicker">Chuyên đề 03 · 09:20 – 09:40 · Hướng Đ</div>
+    <h2>Tóm tắt, trích xuất ý chính và kiểm tra chéo</h2>
+    <div class="grid g4">
+      <div class="card"><div class="code">BƯỚC 1</div><h3>Đưa nguồn gốc</h3><p style="font-size:14.5px">Dán văn bản hoặc tải file. Không để AI “nhớ” tài liệu.</p></div>
+      <div class="card"><div class="code">BƯỚC 2</div><h3>Tóm tắt có dẫn vị trí</h3><p style="font-size:14.5px">Mỗi ý ghi trang, mục, đoạn trong bản gốc.</p></div>
+      <div class="card"><div class="code">BƯỚC 3</div><h3>Trích xuất cấu trúc</h3><p style="font-size:14.5px">Định nghĩa, định lý kèm đủ giả thiết, ví dụ, công thức.</p></div>
+      <div class="card"><div class="code">BƯỚC 4</div><h3>Đối chiếu bản gốc</h3><p style="font-size:14.5px">Đánh dấu chỗ Thiếu – Sai – Thêm.</p></div>
+    </div>
+    <h3 style="margin-top:24px">Kiểm chứng ba lớp</h3>
+    <div class="grid">
+      <div class="card tint"><b>Lớp 1 · Nhất quán nội tại.</b> Các bước có suy ra nhau? Ký hiệu, chỉ số, đơn vị có nhất quán? Kết luận có trả lời đúng câu hỏi?</div>
+      <div class="card tint"><b>Lớp 2 · Đối chiếu nguồn.</b> Khẳng định có trong tài liệu gốc? Nguồn có tồn tại, uy tín, đúng phiên bản? Trích dẫn có khớp nội dung?</div>
+      <div class="card" style="background:var(--teal);color:#fff;border:0"><b>Lớp 3 · Kiểm tra độc lập.</b> Tính lại bằng công cụ khác, chạy code, thử n = 0, 1, 2, tìm phản ví dụ, hỏi một công cụ AI thứ hai.</div>
+    </div>
+    <div class="two" style="margin-top:16px">
+      <div class="card"><h3>Kiểm tra một trích dẫn</h3><ol class="steps-list"><li>Tìm tiêu đề chính xác trên <a href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar</a> hoặc <a href="https://www.semanticscholar.org" target="_blank" rel="noopener">Semantic Scholar</a></li><li>Dán DOI vào <a href="https://doi.org" target="_blank" rel="noopener">doi.org</a> – đúng bài, tác giả, năm?</li><li>Đọc ít nhất phần tóm tắt</li><li>Trích dẫn bài đã đọc, không ghi “theo ChatGPT”</li></ol></div>
+      <div class="card"><h3>Ghi nhãn thông tin</h3><p><span class="pill">Đã xác minh</span> đối chiếu nguồn hoặc tính lại độc lập – được dùng.</p><p><span class="pill gold">Suy luận</span> hợp lý nhưng chưa kiểm – chỉ dùng khi ghi rõ là giả định.</p><p><span class="pill red">Chưa rõ</span> thiếu bằng chứng – không dùng.</p></div>
+    </div>
+  </section>
+
+  <section id="liem-chinh">
+    <div class="kicker">Chuyên đề 04 · 09:40 – 10:00 · Hướng N và T</div>
+    <h2>Quy định và liêm chính học thuật khi dùng AI</h2>
+    <div class="card tint-gold" style="margin-bottom:16px"><b>Văn bản áp dụng:</b> nội dung dưới đây là nguyên tắc thực hành chung. Luôn đối chiếu với quy định hiện hành của Trường/Khoa và đề cương từng học phần; khi văn bản chính thức quy định khác, văn bản chính thức được ưu tiên.</div>
+    <div class="grid g4">
+      <div class="card"><h3>Bài tập</h3><p style="font-size:14.5px">Theo đề cương học phần và hướng dẫn của giảng viên. Có dùng AI thì khai báo.</p></div>
+      <div class="card"><h3>Tiểu luận</h3><p style="font-size:14.5px">Khai báo công cụ, mục đích, phần đã dùng. Trích dẫn mọi nguồn đã đọc. Lưu hội thoại.</p></div>
+      <div class="card"><h3>Khóa luận</h3><p style="font-size:14.5px">Thống nhất trước với giảng viên hướng dẫn; khai báo; bảo vệ được mọi nội dung.</p></div>
+      <div class="card tint-red"><h3>Thi, kiểm tra</h3><p style="font-size:14.5px">Không dùng AI nếu không được cho phép rõ ràng – vi phạm quy chế thi.</p></div>
+    </div>
+    <div class="two" style="margin-top:16px">
+      <div class="card"><h3>Đạo văn AI: bốn dạng</h3><ul class="clean"><li>Nộp nội dung AI tạo như của mình</li><li>Dùng AI ở mức cần khai báo nhưng không khai báo</li><li>Dẫn nguồn do AI gợi ý mà chưa kiểm tra, chưa đọc</li><li>Dùng AI diễn đạt lại để “lách” phần mềm kiểm tra đạo văn</li></ul><div class="check">Công cụ “phát hiện AI” có thể báo nhầm. Bằng chứng tốt nhất là <b>quá trình</b>: bản nháp, lịch sử chỉnh sửa, hội thoại, khả năng giải thích lại.</div></div>
+      <div>
+        <div class="prompt light"><div class="ptitle">Trích dẫn theo APA 7</div><pre>Tác giả công cụ. (Năm). Tên công cụ (phiên bản) [Mô hình ngôn ngữ lớn]. URL
+
+Ví dụ minh họa: OpenAI. (2026). ChatGPT (phiên bản ngày 10/12/2026) [Mô hình ngôn ngữ lớn]. https://chatgpt.com</pre></div>
+        <div class="prompt"><div class="ptitle">Mẫu câu khai báo</div><pre>Tôi đã sử dụng [tên công cụ, phiên bản] vào [ngày] để [mục đích cụ thể] trong [phần nào của bài]. Tôi đã kiểm tra, chỉnh sửa và chịu hoàn toàn trách nhiệm về nội dung cuối cùng. Các prompt chính được đính kèm ở [phụ lục].</pre></div>
+      </div>
+    </div>
+    <div class="card dark-card" style="margin-top:16px"><div class="kicker" style="color:#7fd1be">Hướng T – Tự chủ</div><h3>Nguy cơ lớn nhất: ảo tưởng rằng mình đã hiểu</h3>
+      <div class="grid g4" style="margin-top:10px">
+        <div><b style="color:#d9a441">Tự làm trước 15–20 phút</b><p style="color:#c9d3da;font-size:14px">Hỏi gợi ý trước khi hỏi lời giải.</p></div>
+        <div><b style="color:#d9a441">Dùng AI để kiểm tra</b><p style="color:#c9d3da;font-size:14px">Đưa lời giải của bạn cho AI phản biện.</p></div>
+        <div><b style="color:#d9a441">Giải thích lại</b><p style="color:#c9d3da;font-size:14px">Kỹ thuật Feynman – bằng lời của chính mình.</p></div>
+        <div><b style="color:#d9a441">Có buổi không AI</b><p style="color:#c9d3da;font-size:14px">Luyện đề như phòng thi để đo năng lực thật.</p></div>
+      </div>
+      <p style="color:#fff;margin:6px 0 0"><i>“Nếu ngày mai không còn AI, mình có tự làm lại được bài này không?”</i></p></div>
+    <div class="card" style="margin-top:16px"><h3>Góc nhìn doanh nghiệp · chia sẻ từ chuyên gia FPT Software</h3><p style="margin:0">Code do AI viết vẫn phải review và test · không đưa mã nguồn, dữ liệu khách hàng vào công cụ chưa được phê duyệt · người ký commit chịu trách nhiệm · năng lực đặt vấn đề, thiết kế, kiểm chứng ngày càng quan trọng.</p></div>
+  </section>
+  <div class="actions"><a class="btn btn-primary" href="tram-1.html">Sang phần thực hành: Trạm 1 →</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

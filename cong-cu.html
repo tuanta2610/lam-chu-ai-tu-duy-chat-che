@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Công cụ AI theo nhóm | Làm chủ AI bằng Tư duy chặt chẽ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Tài nguyên · Hướng B – Bài toán</div>
+    <h1>Công cụ AI theo nhóm</h1>
+    <p>Chọn đúng công cụ cho đúng việc – và luôn biết sẽ kiểm chứng bằng cách nào. Tên sản phẩm thay đổi nhanh; hãy nhớ <b style="color:#fff">nhóm chức năng</b>. Đọc điều khoản dữ liệu của từng công cụ trước khi dùng.</p>
+  </div>
+
+  <div data-filter-list>
+    <input class="search" type="search" placeholder="Tìm công cụ hoặc việc cần làm… (vd: tích phân, trích dẫn, code)" aria-label="Tìm công cụ">
+    <div class="filters">
+      <button type="button" class="on" data-cat="all">Tất cả</button>
+      <button type="button" data-cat="chat">Trợ lý hội thoại</button>
+      <button type="button" data-cat="code">Hỗ trợ lập trình</button>
+      <button type="button" data-cat="tracuu">Tra cứu – tổng hợp</button>
+      <button type="button" data-cat="ngoaingu">Học ngoại ngữ</button>
+      <button type="button" data-cat="tinhtoan">Tính toán &amp; kiểm chứng</button>
+    </div>
+    <p class="sub"><span class="count">0</span> công cụ</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th style="width:20%">Công cụ</th><th style="width:16%">Nhóm</th><th>Dùng tốt cho</th><th>Cần lưu ý / kiểm chứng</th></tr></thead>
+        <tbody class="filter-items">
+          <tr data-cat="chat"><td class="first"><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT ↗</a></td><td>Trợ lý hội thoại</td><td>Giải thích khái niệm, gợi ý hướng giải, phản biện bài viết; một số gói có chạy code.</td><td>Có thể bịa chi tiết và chiều theo câu hỏi. Tự giải lại, hỏi phản ví dụ.</td></tr>
+          <tr data-cat="chat"><td class="first"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini ↗</a></td><td>Trợ lý hội thoại</td><td>Giải thích, tóm tắt, làm việc với tài liệu Google.</td><td>Như trên. So sánh với một công cụ thứ hai ở Trạm 1.</td></tr>
+          <tr data-cat="chat"><td class="first"><a href="https://claude.ai" target="_blank" rel="noopener">Claude ↗</a></td><td>Trợ lý hội thoại</td><td>Đọc tài liệu dài, phản biện lập luận, viết và giải thích code.</td><td>Như trên. Yêu cầu nêu giả định và mức chắc chắn.</td></tr>
+          <tr data-cat="chat"><td class="first"><a href="https://copilot.microsoft.com" target="_blank" rel="noopener">Microsoft Copilot ↗</a></td><td>Trợ lý hội thoại</td><td>Hỏi đáp có kèm kết quả tìm kiếm web.</td><td>Mở link nguồn để đối chiếu, không chỉ đọc phần tóm tắt.</td></tr>
+          <tr data-cat="code"><td class="first"><a href="https://github.com/features/copilot" target="_blank" rel="noopener">GitHub Copilot ↗</a></td><td>Hỗ trợ lập trình</td><td>Gợi ý code ngay trong trình soạn thảo, giải thích đoạn code.</td><td>Code chạy được vẫn có thể sai logic. Viết test, đọc hiểu từng dòng.</td></tr>
+          <tr data-cat="code"><td class="first"><a href="https://cursor.com" target="_blank" rel="noopener">Cursor ↗</a></td><td>Hỗ trợ lập trình</td><td>Trình soạn thảo tích hợp AI, sửa nhiều file theo yêu cầu.</td><td>Xem lại mọi thay đổi trước khi chấp nhận.</td></tr>
+          <tr data-cat="code"><td class="first"><a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code ↗</a></td><td>Hỗ trợ lập trình</td><td>Agent lập trình chạy lệnh, đọc và sửa mã nguồn trong dự án.</td><td>Chỉ cấp quyền cho thư mục dự án; review trước khi commit.</td></tr>
+          <tr data-cat="code"><td class="first"><a href="https://openai.com/codex/" target="_blank" rel="noopener">Codex ↗</a></td><td>Hỗ trợ lập trình</td><td>Agent lập trình của OpenAI cho các tác vụ trên mã nguồn.</td><td>Như trên: chạy test, đọc diff.</td></tr>
+          <tr data-cat="tracuu"><td class="first"><a href="https://www.perplexity.ai" target="_blank" rel="noopener">Perplexity ↗</a></td><td>Tra cứu – tổng hợp</td><td>Trả lời có trích dẫn nguồn web.</td><td>Trích dẫn có thể không khớp nội dung – mở nguồn để đọc.</td></tr>
+          <tr data-cat="tracuu"><td class="first"><a href="https://notebooklm.google.com" target="_blank" rel="noopener">NotebookLM ↗</a></td><td>Tra cứu – tổng hợp</td><td>Hỏi đáp, tóm tắt trên chính tài liệu bạn tải lên.</td><td>Hợp với Trạm 3. Vẫn đối chiếu lại bản gốc.</td></tr>
+          <tr data-cat="tracuu"><td class="first"><a href="https://elicit.com" target="_blank" rel="noopener">Elicit ↗</a></td><td>Tra cứu – tổng hợp</td><td>Tìm và trích xuất thông tin từ bài báo khoa học.</td><td>Đọc ít nhất phần tóm tắt bài gốc trước khi trích dẫn.</td></tr>
+          <tr data-cat="tracuu"><td class="first"><a href="https://consensus.app" target="_blank" rel="noopener">Consensus ↗</a></td><td>Tra cứu – tổng hợp</td><td>Tìm kết luận từ tài liệu nghiên cứu.</td><td>Kiểm tra phạm vi và phương pháp của từng nghiên cứu.</td></tr>
+          <tr data-cat="tracuu"><td class="first"><a href="https://www.semanticscholar.org" target="_blank" rel="noopener">Semantic Scholar ↗</a></td><td>Tra cứu – tổng hợp</td><td>Cơ sở dữ liệu bài báo, có tóm tắt tự động.</td><td>Dùng để xác minh trích dẫn do AI đưa ra.</td></tr>
+          <tr data-cat="tracuu"><td class="first"><a href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar ↗</a></td><td>Tra cứu – tổng hợp</td><td>Tìm bài báo theo tiêu đề, tác giả; xem số lần trích dẫn.</td><td>Công cụ chính để kiểm tra trích dẫn giả.</td></tr>
+          <tr data-cat="tracuu"><td class="first"><a href="https://doi.org" target="_blank" rel="noopener">doi.org ↗</a></td><td>Tra cứu – tổng hợp</td><td>Phân giải DOI tới trang bài báo gốc.</td><td>DOI dẫn tới bài khác = dấu hiệu trích dẫn giả.</td></tr>
+          <tr data-cat="ngoaingu"><td class="first"><a href="https://elsaspeak.com" target="_blank" rel="noopener">ELSA Speak ↗</a></td><td>Học ngoại ngữ</td><td>Luyện phát âm tiếng Anh có chấm điểm.</td><td>Kết hợp luyện với người thật.</td></tr>
+          <tr data-cat="ngoaingu"><td class="first"><a href="https://www.duolingo.com" target="_blank" rel="noopener">Duolingo ↗</a></td><td>Học ngoại ngữ</td><td>Luyện từ vựng, ngữ pháp hằng ngày.</td><td>Thuật ngữ chuyên ngành Toán – Tin cần học thêm từ giáo trình.</td></tr>
+          <tr data-cat="tinhtoan"><td class="first"><a href="https://www.wolframalpha.com" target="_blank" rel="noopener">Wolfram|Alpha ↗</a></td><td>Tính toán &amp; kiểm chứng</td><td>Tích phân, đạo hàm, giải phương trình, ma trận – kết quả chính xác.</td><td>Kiểm tra lại cách hệ thống hiểu đề bạn nhập.</td></tr>
+          <tr data-cat="tinhtoan"><td class="first"><a href="https://www.sympy.org" target="_blank" rel="noopener">SymPy ↗</a></td><td>Tính toán &amp; kiểm chứng</td><td>Thư viện Python tính toán ký hiệu: kiểm tra số nguyên tố, tích phân, trị riêng…</td><td>Bạn tự chạy code – con đường kiểm chứng độc lập tốt.</td></tr>
+          <tr data-cat="tinhtoan"><td class="first"><a href="https://www.geogebra.org" target="_blank" rel="noopener">GeoGebra ↗</a></td><td>Tính toán &amp; kiểm chứng</td><td>Vẽ đồ thị, hình học động, minh họa trực quan.</td><td>Hình vẽ minh họa không thay cho chứng minh.</td></tr>
+          <tr data-cat="tinhtoan"><td class="first"><a href="https://lean-lang.org" target="_blank" rel="noopener">Lean ↗</a></td><td>Tính toán &amp; kiểm chứng</td><td>Trợ lý chứng minh hình thức: máy kiểm tra từng bước chứng minh.</td><td>Đường cong học tập cao; hợp cho sinh viên quan tâm chứng minh hình thức.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="empty" style="display:none">Không tìm thấy công cụ phù hợp.</div>
+  </div>
+
+  <section>
+    <div class="grid g2">
+      <div class="card tint-gold"><h3>Quy tắc chọn công cụ</h3><p style="margin:0">Phần cần <b>chính xác</b> → công cụ tính toán, code chạy được. Phần cần <b>giải thích</b> → trợ lý hội thoại. Phần cần <b>nguồn</b> → công cụ tra cứu, rồi mở nguồn gốc.</p></div>
+      <div class="card tint-red"><h3>Dữ liệu</h3><p style="margin:0">Không dán đề thi, thông tin cá nhân, dữ liệu nghiên cứu chưa công bố vào công cụ công cộng. Đọc chính sách dữ liệu của từng công cụ.</p></div>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

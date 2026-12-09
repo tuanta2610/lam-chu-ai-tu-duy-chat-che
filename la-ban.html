@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La bàn Tư duy chặt chẽ | Làm chủ AI bằng Tư duy chặt chẽ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Bài tập nhóm · 60 phút · cả bốn hướng</div>
+    <h1>La bàn Tư duy chặt chẽ</h1>
+    <p class="mission"><strong>Nhiệm vụ:</strong> đi qua bốn trạm, ghi lại bằng chứng rằng nhóm đã hỏi đúng, kiểm chứng đến cùng, dùng AI đúng nguyên tắc – và tự mình hiểu kết quả.</p>
+    <div class="actions"><a class="btn btn-light" href="#phieu">Điền phiếu trực tuyến ↓</a><a class="btn btn-ghost" href="files/La_ban_Tu_duy_chat_che_Compass_Exercise.docx" download>Tải phiếu giấy (DOCX) ↓</a></div>
+  </div>
+
+  <section>
+    <div class="kicker">Bốn hướng</div>
+    <h2>Mỗi lần dùng AI, tự hỏi bốn câu</h2>
+    <div class="card">
+      <div class="dir" id="B"><span class="letter">B</span><div><h3>Bài toán</h3><p>Tôi thực sự cần gì? Công cụ nào phù hợp? Câu hỏi của tôi đã đủ rõ và đủ giả thiết chưa?</p><div class="tags" style="color:var(--teal);font-weight:700;font-size:13px">Chuyên đề 1–2 · <a href="tram-2.html">Trạm 2</a></div></div></div>
+      <div class="dir" id="D"><span class="letter gold">Đ</span><div><h3>Đối chiếu</h3><p>Khẳng định này dựa trên nguồn nào? Tôi đã kiểm chứng bằng một cách độc lập chưa?</p><div style="color:var(--teal);font-weight:700;font-size:13px">Chuyên đề 3 · <a href="tram-1.html">Trạm 1</a>, <a href="tram-3.html">Trạm 3</a></div></div></div>
+      <div class="dir" id="N"><span class="letter">N</span><div><h3>Nguyên tắc</h3><p>Việc dùng AI ở đây có được phép không? Tôi đã trích dẫn và khai báo đầy đủ chưa?</p><div style="color:var(--teal);font-weight:700;font-size:13px">Chuyên đề 4 · <a href="tram-4.html">Trạm 4</a></div></div></div>
+      <div class="dir" id="T"><span class="letter gold">T</span><div><h3>Tự chủ</h3><p>Tôi có tự giải thích lại được không? Nếu ngày mai không còn AI, tôi có làm lại được không?</p><div style="color:var(--teal);font-weight:700;font-size:13px">Chuyên đề 4 · Kim chỉ nam cá nhân</div></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="grid g3">
+      <div class="card"><h3>Cách chạy</h3><p>Nhóm 2–3 người, 4 trạm × 15 phút. Ban tổ chức bấm giờ và chiếu slide của trạm.</p></div>
+      <div class="card"><h3>Ba vai trò</h3><p><b>Người hỏi</b> viết prompt · <b>Người kiểm chứng</b> đối chiếu, tính lại · <b>Người ghi</b> điền phiếu. Xoay vòng sau mỗi trạm.</p></div>
+      <div class="card"><h3>Cần nộp</h3><p>Phiếu giấy, ảnh chụp phiếu, hoặc nội dung chép từ phiếu trực tuyến bên dưới.</p></div>
+    </div>
+  </section>
+
+  <section id="phieu">
+    <div class="kicker">Lưu tự động trên trình duyệt này · không gửi đi đâu</div>
+    <h2>Phiếu La bàn trực tuyến</h2>
+    <p class="sub">Nội dung chỉ lưu trong trình duyệt của bạn. Khi xong, bấm “Chép kết quả” để dán vào email/biểu mẫu nộp bài, hoặc “In / Lưu PDF”.</p>
+    <form class="form" id="compass-form" onsubmit="return false">
+      <div class="card">
+        <span class="pill">Thông tin nhóm</span>
+        <div class="grid g3">
+          <div><label for="f-names">Họ tên / thành viên nhóm</label><input type="text" id="f-names" name="names"></div>
+          <div><label for="f-group">Nhóm / MSSV</label><input type="text" id="f-group" name="group"></div>
+          <div><label for="f-tools">Công cụ A và B (tên, phiên bản)</label><input type="text" id="f-tools" name="tools"></div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <span class="pill">1 · Đối chiếu hai công cụ · Hướng Đ</span>
+        <div class="grid g2">
+          <div><label for="f-1q">Câu đã chọn và điểm (A / B, thang 10)</label><textarea id="f-1q" name="t1_scores" placeholder="VD: Q2 – A: 9/10, B: 4/10; Q5 – A: 8/10, B: 8/10"></textarea></div>
+          <div><label for="f-1v">Đáp án đúng và cách kiểm chứng</label><textarea id="f-1v" name="t1_verify"></textarea></div>
+        </div>
+        <label for="f-1e">Lỗi đáng chú ý nhất của AI</label><textarea id="f-1e" name="t1_error"></textarea>
+        <a href="tram-1.html" style="font-size:14px">Mở Trạm 1 (có bảng chấm tự tính) →</a>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <span class="pill">2 · Viết và tinh chỉnh prompt · Hướng B</span>
+        <label for="f-2c">Khái niệm đã chọn</label><input type="text" id="f-2c" name="t2_concept">
+        <div class="grid g2">
+          <div><label for="f-2v1">v1 · đã thêm gì, kết quả thay đổi ra sao</label><textarea id="f-2v1" name="t2_v1"></textarea></div>
+          <div><label for="f-2v2">v2 · ràng buộc kiểm chứng đã thêm, tác dụng</label><textarea id="f-2v2" name="t2_v2"></textarea></div>
+        </div>
+        <label for="f-2fix">Một lỗi/thiếu sót của v0 mà v2 đã khắc phục</label><textarea id="f-2fix" name="t2_fix"></textarea>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <span class="pill">3 · Tóm tắt và đối chiếu bản gốc · Hướng Đ</span>
+        <div class="grid g2">
+          <div><label for="f-3s">Số ý chính đúng (/8)</label><input type="text" id="f-3s" name="t3_score"></div>
+          <div><label for="f-3p">Prompt tóm tắt đã dùng (tóm tắt)</label><input type="text" id="f-3p" name="t3_prompt"></div>
+        </div>
+        <label for="f-3e">Bảng lỗi: AI viết… / Bản gốc nói… / Loại lỗi (Thiếu – Sai – Thêm)</label><textarea id="f-3e" name="t3_errors" style="min-height:120px"></textarea>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <span class="pill gold">4 · Tình huống và khai báo AI · Hướng N</span>
+        <label for="f-4v">Phán quyết A–F và lý do ngắn</label><textarea id="f-4v" name="t4_verdicts" placeholder="A: … vì …&#10;B: … vì …"></textarea>
+        <label for="f-4d">Câu khai báo việc dùng AI (đủ: công cụ · mục đích · phạm vi · trách nhiệm)</label><textarea id="f-4d" name="t4_declaration"></textarea>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <span class="pill gold">5 · Kim chỉ nam cá nhân · Hướng T</span>
+        <div class="grid g3">
+          <div><label for="f-5a">Một việc tôi sẽ LUÔN kiểm chứng</label><textarea id="f-5a" name="t5_always"></textarea></div>
+          <div><label for="f-5b">Một việc tôi sẽ KHÔNG giao cho AI</label><textarea id="f-5b" name="t5_never"></textarea></div>
+          <div><label for="f-5c">Một thói quen tự chủ bắt đầu từ tuần này</label><textarea id="f-5c" name="t5_habit"></textarea></div>
+        </div>
+      </div>
+      <div class="actions no-print" style="margin-top:18px">
+        <button class="btn btn-primary" type="button" id="compass-copy">Chép kết quả</button>
+        <button class="btn btn-outline" type="button" id="compass-print">In / Lưu PDF</button>
+        <button class="btn btn-outline" type="button" id="compass-reset">Xoá phiếu</button>
+      </div>
+    </form>
+  </section>
+
+  <section>
+    <div class="card tint"><h3>Kiểm tra kết quả</h3><p style="margin:0">Một bạn ở nhóm khác đọc phiếu của bạn có biết được: AI đã sai ở đâu, nhóm đã kiểm chứng bằng cách nào, và việc dùng AI trong bài đã được khai báo ra sao không?</p></div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

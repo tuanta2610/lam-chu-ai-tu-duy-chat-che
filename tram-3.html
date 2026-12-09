@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trạm 3 · Tóm tắt và đối chiếu bản gốc | Làm chủ AI bằng Tư duy chặt chẽ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Trạm 3 · 10:30 – 10:45 · Hướng Đ – Đối chiếu</div>
+    <h1>Tóm tắt văn bản bằng AI rồi đối chiếu với bản gốc</h1>
+    <p class="mission"><strong>Nhiệm vụ:</strong> cho AI tóm tắt văn bản “Phương pháp Newton–Raphson” trong tối đa 120 từ, rồi đối chiếu với 8 ý chính để tìm chỗ Thiếu – Sai – Thêm.</p>
+    <div class="actions"><button class="btn btn-light" type="button" id="copy-all">Chép prompt + văn bản</button><a class="btn btn-ghost" href="#checklist">Checklist 8 ý ↓</a></div>
+  </div>
+
+  <div class="two">
+    <div class="card"><h3>Bạn sẽ học được</h3><ul class="clean">
+      <li>Phát hiện lỗi bỏ giả thiết, khái quát quá mức, thêm thông tin không có trong nguồn.</li>
+      <li>Thói quen đưa nguồn gốc cho AI và đối chiếu lại bản gốc.</li></ul></div>
+    <div class="card"><h3>Lựa chọn thay thế</h3><p>Nhóm có thể dùng một mục (1–2 trang) trong giáo trình hoặc bài báo của mình. Khi đó hãy tự lập danh sách ý chính <b>trước</b> khi hỏi AI.</p></div>
+  </div>
+
+  <section>
+    <div class="step">
+      <div class="label">Bước 1</div><h3>Prompt tóm tắt có kiểm soát</h3>
+      <div class="prompt" id="p-sum"><div class="ptitle">Prompt tóm tắt</div><pre>Chỉ dựa trên văn bản dưới đây, hãy tóm tắt trong tối đa 120 từ. Liệt kê riêng mọi định nghĩa và định lý kèm ĐẦY ĐỦ giả thiết. Mỗi ý ghi số đoạn tương ứng. Không thêm thông tin ngoài văn bản; chỗ nào không rõ, hãy ghi [không rõ].</pre></div>
+    </div>
+    <div class="step">
+      <div class="label">Bước 2</div><h3>Văn bản: Phương pháp Newton–Raphson</h3>
+      <div class="card" id="newton" style="line-height:1.75">
+        <p>(1) Phương pháp Newton–Raphson là một phương pháp lặp để tìm nghiệm gần đúng của phương trình f(x) = 0, trong đó f là hàm khả vi. Xuất phát từ một giá trị ban đầu x₀, dãy lặp được xác định bởi công thức xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ).</p>
+        <p>(2) Về mặt hình học, xₙ₊₁ là hoành độ giao điểm của tiếp tuyến với đồ thị của f tại điểm (xₙ, f(xₙ)) và trục hoành. Nói cách khác, ở mỗi bước ta thay hàm f bằng xấp xỉ tuyến tính của nó rồi giải phương trình tuyến tính đó.</p>
+        <p>(3) Định lý hội tụ địa phương: giả sử f khả vi liên tục đến cấp hai trong một lân cận của nghiệm x*, với f(x*) = 0 và f′(x*) ≠ 0. Khi đó tồn tại δ &gt; 0 sao cho với mọi x₀ thỏa |x₀ − x*| &lt; δ, dãy (xₙ) hội tụ về x*, và sự hội tụ là bậc hai: tồn tại hằng số C sao cho |xₙ₊₁ − x*| ≤ C·|xₙ − x*|² với mọi n. Trong thực hành, khi đã ở gần nghiệm, số chữ số đúng xấp xỉ tăng gấp đôi sau mỗi bước lặp.</p>
+        <p>(4) Cần lưu ý rằng định lý chỉ bảo đảm hội tụ khi x₀ đủ gần nghiệm. Nếu tại một bước nào đó f′(xₙ) = 0 thì công thức lặp không xác định. Nếu x* là nghiệm bội (f′(x*) = 0), phương pháp thường chỉ hội tụ tuyến tính. Dãy lặp cũng có thể không hội tụ mà dao động: với f(x) = x³ − 2x + 2 và x₀ = 0, ta được x₁ = 1, x₂ = 0, x₃ = 1, … và dãy lặp mãi giữa 0 và 1.</p>
+        <p>(5) Ví dụ: để tính √2, xét f(x) = x² − 2 và chọn x₀ = 1. Ta có x₁ = 1,5; x₂ ≈ 1,416667; x₃ ≈ 1,414216, trong khi √2 ≈ 1,414214. Chỉ sau ba bước, sai số đã nhỏ hơn 3·10⁻⁶.</p>
+        <p style="margin:0">(6) So với phương pháp chia đôi – luôn hội tụ nếu f liên tục và đổi dấu trên đoạn ban đầu, nhưng chỉ hội tụ tuyến tính – phương pháp Newton nhanh hơn nhiều khi điểm đầu tốt, đổi lại mỗi bước phải tính cả f và f′, và kém ổn định hơn khi điểm đầu xa nghiệm.</p>
+      </div>
+      <p style="font-size:13.5px;color:var(--muted)">Văn bản do Ban tổ chức biên soạn cho mục đích thực hành.</p>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <div class="two">
+      <div class="card">
+        <div class="card-head"><h3 style="margin:0">Checklist 8 ý chính</h3><span class="score-big" id="score">0/8</span></div>
+        <p style="color:var(--muted);font-size:14px">Đánh dấu những ý bản tóm tắt của AI nêu <b>đúng và đủ</b>.</p>
+        <div class="checklist" data-count="score">
+          <label><input type="checkbox"> Công thức lặp xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ) (đoạn 1)</label>
+          <label><input type="checkbox"> Ý nghĩa hình học: giao điểm của tiếp tuyến với trục hoành (đoạn 2)</label>
+          <label><input type="checkbox"> Điều kiện: f khả vi liên tục cấp hai gần nghiệm và f′(x*) ≠ 0 (đoạn 3)</label>
+          <label><input type="checkbox"> Chỉ hội tụ địa phương: x₀ phải đủ gần nghiệm (đoạn 3–4)</label>
+          <label><input type="checkbox"> Tốc độ hội tụ bậc hai (đoạn 3)</label>
+          <label><input type="checkbox"> Nghiệm bội: thường chỉ hội tụ tuyến tính (đoạn 4)</label>
+          <label><input type="checkbox"> Có thể dao động: f(x) = x³ − 2x + 2, x₀ = 0 (đoạn 4)</label>
+          <label><input type="checkbox"> So với chia đôi: nhanh hơn nhưng kém ổn định, cần tính f′ (đoạn 6)</label>
+        </div>
+      </div>
+      <div>
+        <div class="card tint-red"><h3>Năm kiểu lỗi cần săn</h3><ul class="clean">
+          <li><b>Bỏ giả thiết</b> – “Newton luôn hội tụ bậc hai”.</li>
+          <li><b>Khái quát quá mức</b> – từ một ví dụ suy ra mọi trường hợp.</li>
+          <li><b>Đảo chiều kéo theo</b> – viết ngược chiều “⇒”.</li>
+          <li><b>Thêm thông tin không có</b> – lịch sử, tác giả, ứng dụng ngoài văn bản.</li>
+          <li><b>Sai số liệu, ký hiệu</b> – nhầm ≤ với &lt;, sai chỉ số.</li></ul>
+          <p style="margin-top:10px"><b>Bỏ một giả thiết là đã thay đổi định lý.</b></p></div>
+        <div class="card" style="margin-top:16px"><h3>Bước 3 – Yêu cầu sửa</h3>
+          <div class="prompt light"><div class="ptitle">Phản hồi mẫu</div><pre>Bản tóm tắt của bạn bỏ mất điều kiện của định lý hội tụ ở đoạn 3. Hãy viết lại, giữ nguyên giới hạn 120 từ nhưng nêu đủ mọi giả thiết.</pre></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card"><h3>Sản phẩm cần có</h3><p>Mục 3 trên phiếu La bàn: số ý chính đúng / 8 và bảng lỗi Thiếu – Sai – Thêm.</p>
+      <div class="check"><b>Kiểm tra kết quả:</b> đối chiếu đủ 8 ý, ghi được ít nhất một lỗi (hoặc xác nhận có lý do rằng không có lỗi), và bản tóm tắt cuối cùng giữ đủ điều kiện f′(x*) ≠ 0 và “x₀ đủ gần nghiệm”.</div></div>
+  </section>
+  <div class="actions"><a class="btn btn-outline" href="tram-2.html">← Trạm 2</a><a class="btn btn-primary" href="tram-4.html">Trạm 4 →</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/app.js"></script>
+<script>
+document.getElementById("copy-all").addEventListener("click", function () {
+  var t = document.querySelector("#p-sum pre").innerText.trim() + "\n\n" + document.getElementById("newton").innerText.trim();
+  window.siteCopy(t, this);
+});
+</script>
+</body>
+</html>

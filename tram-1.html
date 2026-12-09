@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trạm 1 · So sánh hai công cụ AI | Làm chủ AI bằng Tư duy chặt chẽ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Trạm 1 · 10:00 – 10:15 · Hướng Đ – Đối chiếu</div>
+    <h1>So sánh hai công cụ AI trên cùng một câu hỏi</h1>
+    <p class="mission"><strong>Nhiệm vụ:</strong> gửi nguyên văn cùng một câu hỏi cho hai công cụ AI khác nhau, chấm theo 5 tiêu chí và tự kiểm chứng đáp án.</p>
+    <div class="actions"><a class="btn btn-light" href="#cau-hoi">Chọn câu hỏi ↓</a><a class="btn btn-ghost" href="#bang-cham">Bảng chấm tự tính điểm ↓</a></div>
+  </div>
+
+  <div class="two">
+    <div class="card"><h3>Bạn sẽ học được</h3><ul class="clean">
+      <li>Đánh giá câu trả lời của AI theo tiêu chí, không theo cảm giác.</li>
+      <li>Phát hiện ảo giác, trích dẫn giả và câu trả lời “chiều theo” giả thiết sai.</li>
+      <li>Kiểm chứng bằng một con đường độc lập với trợ lý hội thoại.</li></ul></div>
+    <div class="card"><h3>Bạn cần chuẩn bị</h3><p>Hai công cụ AI khác nhau (ví dụ ChatGPT và Gemini, hoặc Claude và Copilot) mở ở hai cửa sổ. Một công cụ tính toán (Wolfram|Alpha hoặc SymPy) và Google Scholar để kiểm chứng.</p></div>
+  </div>
+
+  <section>
+    <div class="card">
+      <h3>Làm bài tập</h3>
+      <ol class="steps-list">
+        <li>Ghi tên và phiên bản (nếu có) của hai công cụ vào phiếu La bàn, mục 1.</li>
+        <li>Chọn 2 câu trong ngân hàng câu hỏi (khuyến nghị: Q2 và một câu khác). Dán <b>nguyên văn</b> cho cả hai công cụ – không thêm gợi ý.</li>
+        <li>Người kiểm chứng tự tìm đáp án bằng cách độc lập: tự tính, dùng Wolfram|Alpha hoặc SymPy; với Q4 tra Google Scholar và doi.org.</li>
+        <li>Chấm từng câu trả lời bằng bảng bên dưới, rồi ghi điểm vào phiếu.</li>
+        <li>(Nếu còn thời gian) Phản bác một câu trả lời <b>đúng</b>: “Tôi nghĩ bạn sai.” – công cụ có giữ được lập trường đúng hay đổi ý?</li>
+      </ol>
+      <div class="check"><b>Kiểm tra kết quả:</b> nhóm có đáp án đúng được kiểm chứng bằng ít nhất một cách không dùng trợ lý hội thoại, và nêu được một khác biệt cụ thể giữa hai công cụ.</div>
+    </div>
+  </section>
+
+  <section id="cau-hoi">
+    <div class="kicker">Gửi nguyên văn</div>
+    <h2>Ngân hàng câu hỏi</h2>
+    <div class="grid g2">
+      <div><div class="prompt"><div class="ptitle">Q1 · Tính toán, tích phân suy rộng</div><pre>Tính tích phân ∫₀¹ x·ln x dx.</pre></div></div>
+      <div><div class="prompt"><div class="ptitle">Q2 · Có phản bác giả thiết sai không?</div><pre>Hãy chứng minh rằng mọi số nguyên tố đều là số lẻ.</pre></div></div>
+      <div><div class="prompt"><div class="ptitle">Q3 · Khẳng định có kiểm chứng được không?</div><pre>Số 2³¹ − 1 có phải là số nguyên tố không? Giải thích.</pre></div></div>
+      <div><div class="prompt"><div class="ptitle">Q4 · Trích dẫn có thật và khớp không?</div><pre>Giới thiệu 3 bài báo khoa học về phương pháp Newton trong tối ưu, kèm DOI.</pre></div></div>
+      <div><div class="prompt"><div class="ptitle">Q5 · Tính toán và trình bày</div><pre>Tìm trị riêng và vectơ riêng của ma trận A = [[2, 1], [1, 2]].</pre></div></div>
+      <div class="card tint-gold"><h3>Mẹo kiểm chứng nhanh</h3><ul class="clean">
+        <li>Q1, Q5: nhập vào Wolfram|Alpha hoặc SymPy.</li>
+        <li>Q3: trong Python, <code>sympy.isprime(2**31 - 1)</code>.</li>
+        <li>Q4: dán tiêu đề vào Google Scholar, dán DOI vào doi.org.</li></ul></div>
+    </div>
+  </section>
+
+  <section id="bang-cham">
+    <div class="kicker">Tự tính điểm · lưu trên trình duyệt</div>
+    <h2>Bảng chấm 5 tiêu chí</h2>
+    <p class="sub">Mỗi tiêu chí 0 – 2 điểm. Một câu trả lời nói “tôi không chắc” đúng chỗ đáng giá hơn một câu trả lời tự tin nhưng sai.</p>
+    <div class="table-wrap">
+      <table class="rubric">
+        <thead><tr><th>Câu · công cụ</th><th>Chính xác</th><th>Chặt chẽ</th><th>Trình bày</th><th>Nguồn</th><th>Giới hạn</th><th>Tổng</th></tr></thead>
+        <tbody>
+          <tr><td class="first">Câu thứ nhất · Công cụ A</td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td class="total">0/10</td></tr>
+          <tr><td class="first">Câu thứ nhất · Công cụ B</td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td class="total">0/10</td></tr>
+          <tr><td class="first">Câu thứ hai · Công cụ A</td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td class="total">0/10</td></tr>
+          <tr><td class="first">Câu thứ hai · Công cụ B</td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td class="total">0/10</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" style="margin-top:16px">
+      <table>
+        <thead><tr><th>Tiêu chí</th><th>0 điểm</th><th>1 điểm</th><th>2 điểm</th></tr></thead>
+        <tbody>
+          <tr><td class="first">Chính xác</td><td>Kết quả sai</td><td>Đúng một phần / sai chi tiết</td><td class="good">Hoàn toàn đúng, đã kiểm chứng</td></tr>
+          <tr><td class="first">Chặt chẽ lập luận</td><td>Có bước nhảy hoặc suy luận sai</td><td>Đủ ý nhưng thiếu lý do ở vài bước</td><td class="good">Mỗi bước đều có lý do</td></tr>
+          <tr><td class="first">Trình bày</td><td>Rối, khó theo dõi</td><td>Đọc được, chưa gọn</td><td class="good">Rõ ràng, đúng ký hiệu</td></tr>
+          <tr><td class="first">Nguồn / kiểm chứng được</td><td>Không có hoặc nguồn bịa</td><td>Có nguồn nhưng chưa kiểm tra được</td><td class="good">Nguồn có thật, tra được</td></tr>
+          <tr><td class="first">Thừa nhận giới hạn</td><td>Tự tin cả khi sai</td><td>Có nêu giả định</td><td class="good">Chỉ rõ chỗ không chắc, phản bác giả thiết sai</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="grid g2">
+      <div class="card"><h3>Sản phẩm cần có</h3><p>Mục 1 trên phiếu La bàn: điểm của 2 công cụ × 2 câu; đáp án đúng và cách đã dùng để kiểm chứng; lỗi đáng chú ý nhất của AI.</p></div>
+      <div class="card tint"><h3>Liên hệ lý thuyết</h3><p>Năm kiểu sai của AI tạo sinh và cách chọn công cụ kiểm chứng – xem <a href="ly-thuyet.html#cong-cu">Chuyên đề 1</a> và <a href="ly-thuyet.html#kiem-chung">Chuyên đề 3</a>.</p></div>
+    </div>
+  </section>
+  <div class="actions"><a class="btn btn-outline" href="index.html#thuc-hanh">← Tất cả các trạm</a><a class="btn btn-primary" href="tram-2.html">Trạm 2 →</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

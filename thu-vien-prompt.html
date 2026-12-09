@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thư viện prompt | Làm chủ AI bằng Tư duy chặt chẽ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Tài nguyên · dùng lâu dài</div>
+    <h1>Thư viện prompt cho học Toán – Tin</h1>
+    <p>Prompt mẫu đã gắn sẵn ràng buộc kiểm chứng. Thay phần trong [ngoặc vuông] bằng nội dung của bạn – và nhớ: không dán đề thi hay dữ liệu cá nhân.</p>
+  </div>
+
+  <div data-filter-list>
+    <input class="search" type="search" placeholder="Tìm prompt… (vd: chứng minh, code, tóm tắt)" aria-label="Tìm prompt">
+    <div class="filters">
+      <button type="button" class="on" data-cat="all">Tất cả</button>
+      <button type="button" data-cat="hoc">Học khái niệm</button>
+      <button type="button" data-cat="giai">Giải bài &amp; chứng minh</button>
+      <button type="button" data-cat="tailieu">Tài liệu &amp; nguồn</button>
+      <button type="button" data-cat="code">Lập trình</button>
+      <button type="button" data-cat="liemchinh">Liêm chính</button>
+    </div>
+    <p class="sub"><span class="count">0</span> prompt</p>
+    <div class="grid g2 filter-items">
+      <div data-cat="giai"><div class="prompt"><div class="ptitle">Kiểm tra mệnh đề trước khi chứng minh</div><pre>Mệnh đề sau đúng hay sai: [mệnh đề]? Nếu sai, hãy đưa phản ví dụ cụ thể và đề xuất cách sửa mệnh đề cho đúng. Nếu đúng, hãy chứng minh từng bước và nêu rõ mọi giả thiết được dùng.</pre></div></div>
+      <div data-cat="giai"><div class="prompt"><div class="ptitle">Phản biện lời giải của tôi</div><pre>Đây là lời giải của tôi cho bài [đề]. Đừng viết lại lời giải. Hãy đóng vai người chấm: chỉ ra từng bước thiếu lý do, sai, hoặc dùng giả thiết không có trong đề; đánh giá theo thang 10 và giải thích.</pre></div></div>
+      <div data-cat="giai"><div class="prompt"><div class="ptitle">Gia sư Socrates</div><pre>Bạn là gia sư dạy theo phương pháp Socrates. Tôi đang giải bài sau: [dán đề]. KHÔNG đưa ra lời giải. Mỗi lượt chỉ hỏi tôi MỘT câu gợi mở. Khi tôi sai, hãy chỉ ra tôi sai ở đâu nhưng không sửa hộ. Khi tôi giải xong, hãy kiểm tra từng bước, chấm theo thang 10 và nêu một bài tương tự để tôi tự luyện.</pre></div></div>
+      <div data-cat="giai"><div class="prompt"><div class="ptitle">Chia nhỏ bài toán</div><pre>Với bài toán dưới đây, trước hết CHỈ phân tích đề: liệt kê giả thiết, kết luận cần chứng minh, các định nghĩa liên quan và những giả định ngầm mà đề bài không nêu. Chưa giải. [dán đề]</pre></div></div>
+      <div data-cat="hoc"><div class="prompt"><div class="ptitle">Giải thích một khái niệm (V – B – Y – Đ)</div><pre>Bạn là trợ giảng môn [môn]. Tôi là sinh viên năm [..], đã biết [nền tảng]. Hãy phát biểu định nghĩa chính xác của [khái niệm], giải thích trực quan, cho một ví dụ và một phản ví dụ có chứng minh. Trình bày 3 mục, công thức LaTeX, tối đa 350 từ. Nêu rõ giả định và chỗ không chắc chắn.</pre></div></div>
+      <div data-cat="hoc"><div class="prompt"><div class="ptitle">Kiểm tra mức hiểu của tôi</div><pre>Hỏi tôi lần lượt 3 câu hỏi (từ dễ đến khó) để kiểm tra tôi đã thực sự hiểu [khái niệm]. Mỗi lượt chỉ hỏi một câu, chờ tôi trả lời rồi nhận xét. Không đưa đáp án trước khi tôi trả lời.</pre></div></div>
+      <div data-cat="hoc"><div class="prompt"><div class="ptitle">Sinh bài tập tự luyện</div><pre>Tạo 5 bài tập về [chủ đề] từ dễ đến khó cho sinh viên năm [..]. Chưa đưa đáp án. Sau khi tôi gửi lời giải, hãy chấm từng bài và chỉ ra lỗi lập luận.</pre></div></div>
+      <div data-cat="hoc"><div class="prompt"><div class="ptitle">Đọc tài liệu tiếng Anh chuyên ngành</div><pre>Dưới đây là một đoạn trong giáo trình tiếng Anh. Hãy (1) liệt kê các thuật ngữ chuyên ngành kèm nghĩa tiếng Việt thường dùng trong Toán học; (2) dịch sát nghĩa từng câu; (3) đánh dấu chỗ bạn không chắc về cách dịch thuật ngữ. Không diễn giải thêm ngoài văn bản. [dán đoạn văn]</pre></div></div>
+      <div data-cat="tailieu"><div class="prompt"><div class="ptitle">Tóm tắt có kiểm soát</div><pre>Chỉ dựa trên văn bản dưới đây, tóm tắt tối đa [n] từ. Liệt kê riêng định nghĩa và định lý kèm đầy đủ giả thiết, mỗi ý ghi số đoạn/trang. Không thêm thông tin ngoài văn bản; chỗ nào không rõ ghi [không rõ]. [dán văn bản]</pre></div></div>
+      <div data-cat="tailieu"><div class="prompt"><div class="ptitle">Ghi nhãn thông tin</div><pre>Với từng khẳng định trong câu trả lời trên, gắn nhãn [Đã xác minh] / [Suy luận] / [Chưa rõ], kèm nguồn hoặc cách để tôi tự kiểm tra.</pre></div></div>
+      <div data-cat="tailieu"><div class="prompt"><div class="ptitle">Tìm tài liệu mà không bịa nguồn</div><pre>Gợi ý các hướng và từ khoá tìm kiếm (tiếng Anh) để tôi tự tra trên Google Scholar về [chủ đề]. Chỉ nêu tên tài liệu cụ thể nếu bạn chắc chắn nó tồn tại; với mỗi tài liệu, ghi rõ mức độ chắc chắn. Tôi sẽ tự kiểm tra DOI trước khi dùng.</pre></div></div>
+      <div data-cat="code"><div class="prompt"><div class="ptitle">Gỡ lỗi code mà vẫn tự học</div><pre>Code dưới đây cho kết quả [mô tả] thay vì [kỳ vọng]. Đừng sửa hộ ngay. Hãy hỏi tôi tối đa 3 câu để tôi tự tìm ra lỗi; nếu sau đó tôi vẫn chưa tìm ra, hãy chỉ ra dòng có lỗi và giải thích vì sao. [dán code]</pre></div></div>
+      <div data-cat="code"><div class="prompt"><div class="ptitle">Sinh test cho hàm của tôi</div><pre>Viết bộ test (pytest) cho hàm dưới đây, gồm trường hợp thông thường, trường hợp biên (0, rỗng, số âm, số rất lớn) và một trường hợp bạn nghĩ hàm có thể sai. Giải thích ngắn mục đích từng test. Không sửa hàm. [dán hàm]</pre></div></div>
+      <div data-cat="code"><div class="prompt"><div class="ptitle">Kiểm chứng kết quả bằng SymPy</div><pre>Viết đoạn Python dùng SymPy để kiểm tra lại kết quả sau: [kết quả cần kiểm, ví dụ tích phân/đạo hàm/nghiệm]. Chỉ viết code kiểm tra, in ra kết quả so sánh; tôi sẽ tự chạy.</pre></div></div>
+      <div data-cat="liemchinh"><div class="prompt"><div class="ptitle">Soạn câu khai báo việc dùng AI</div><pre>Tôi đã dùng AI như sau: [mô tả trung thực công cụ, ngày, mục đích, phần nào]. Hãy giúp tôi viết một câu khai báo ngắn gọn, đủ 4 thông tin: công cụ, mục đích, phạm vi, trách nhiệm. Không phóng đại hay giảm nhẹ mức độ sử dụng.</pre></div></div>
+      <div data-cat="liemchinh"><div class="prompt"><div class="ptitle">Tôi có đang phụ thuộc AI không?</div><pre>Đây là lời giải tôi đã làm với sự trợ giúp của AI: [dán]. Hãy hỏi tôi 3 câu hỏi "tại sao" về các bước then chốt. Sau khi tôi trả lời, đánh giá xem tôi có thực sự hiểu hay chỉ đang thuật lại.</pre></div></div>
+    </div>
+    <div class="empty" style="display:none">Không tìm thấy prompt phù hợp.</div>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

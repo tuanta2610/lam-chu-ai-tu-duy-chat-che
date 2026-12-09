@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trạm 2 · Viết và tinh chỉnh prompt | Làm chủ AI bằng Tư duy chặt chẽ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Trạm 2 · 10:15 – 10:30 · Hướng B – Bài toán</div>
+    <h1>Viết và tinh chỉnh prompt qua bốn phiên bản</h1>
+    <p class="mission"><strong>Nhiệm vụ:</strong> chọn một khái niệm Toán học, nâng prompt từ một dòng (v0) lên v3 và ghi lại mỗi lần thay đổi giúp kết quả tốt hơn ở đâu.</p>
+    <div class="actions"><a class="btn btn-light" href="#v0">Bắt đầu từ v0 ↓</a><a class="btn btn-ghost" href="ly-thuyet.html#prompt">Ôn cấu trúc V – B – Y – Đ →</a></div>
+  </div>
+
+  <div class="two">
+    <div class="card"><h3>Bạn sẽ học được</h3><ul class="clean">
+      <li>Áp dụng cấu trúc Vai trò – Bối cảnh – Yêu cầu – Định dạng.</li>
+      <li>Thêm ràng buộc kiểm chứng và phản hồi cụ thể để AI sửa.</li>
+      <li>Dùng AI để kiểm tra mức hiểu của chính mình, không phải để chép bài.</li></ul></div>
+    <div class="card"><h3>Gợi ý khái niệm</h3><p>Hội tụ đều của dãy hàm · trị riêng và vectơ riêng · giá trị p (p-value) · độ phức tạp O lớn · không gian mêtric đầy đủ · hoặc một khái niệm nhóm đang học.</p></div>
+  </div>
+
+  <section>
+    <div class="step" id="v0">
+      <div class="label">Bước 1 · v0</div><h3>Prompt một dòng</h3>
+      <div class="prompt"><div class="ptitle">Prompt v0</div><pre>Giải thích [khái niệm].</pre></div>
+      <p>Đọc kết quả. Có đúng trình độ của bạn không? Có ví dụ không? Có chỗ nào bạn không kiểm tra được không?</p>
+    </div>
+    <div class="step">
+      <div class="label">Bước 2 · v1</div><h3>Đủ Vai trò – Bối cảnh – Yêu cầu – Định dạng</h3>
+      <div class="prompt"><div class="ptitle">Prompt v1</div><pre>Bạn là trợ giảng môn [tên môn], giải thích chặt chẽ nhưng dễ hiểu. Tôi là sinh viên năm [..] Khoa Toán – Tin học, đã biết [kiến thức nền] nhưng chưa hiểu rõ [khái niệm]. Hãy (1) phát biểu định nghĩa chính xác; (2) giải thích trực quan ý nghĩa; (3) cho một ví dụ và một phản ví dụ. Trình bày 3 mục có tiêu đề, công thức viết bằng LaTeX, tối đa 350 từ.</pre></div>
+    </div>
+    <div class="step">
+      <div class="label">Bước 3 · v2</div><h3>Thêm ràng buộc kiểm chứng</h3>
+      <div class="prompt"><div class="ptitle">Bổ sung vào cuối prompt v1</div><pre>Nêu rõ mọi giả định bạn dùng. Với phản ví dụ, hãy chứng minh đầy đủ vì sao nó thỏa/không thỏa định nghĩa. Nếu không chắc chắn ở bước nào, hãy nói rõ. Không trích dẫn tài liệu nếu bạn không chắc tài liệu đó tồn tại. Cuối bài, tự kiểm tra lại toàn bộ và liệt kê những điểm cần người đọc tự xác minh.</pre></div>
+      <p>Người kiểm chứng đọc kết quả v2 như chấm bài. Nếu thấy lỗi, gửi một phản hồi <b>cụ thể</b>:</p>
+      <div class="grid g3">
+        <div class="prompt light"><div class="ptitle">Phản hồi mẫu</div><pre>Ở bước 2 bạn dùng tính liên tục của f. Giả thiết đó nằm ở đâu trong đề bài?</pre></div>
+        <div class="prompt light"><div class="ptitle">Phản hồi mẫu</div><pre>Hãy viết lại phần giải thích cho người chưa học tôpô, giữ nguyên độ chặt chẽ.</pre></div>
+        <div class="prompt light"><div class="ptitle">Phản hồi mẫu</div><pre>Kiểm tra lại công thức với n = 1, 2, 3 và báo cho tôi kết quả từng trường hợp.</pre></div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="label">Bước 4 · v3</div><h3>Gia sư Socrates: AI kiểm tra bạn</h3>
+      <div class="prompt"><div class="ptitle">Prompt v3</div><pre>Bây giờ hãy đóng vai người kiểm tra. Hỏi tôi lần lượt 3 câu hỏi (từ dễ đến khó) để kiểm tra tôi đã thực sự hiểu [khái niệm]. Mỗi lượt chỉ hỏi một câu, chờ tôi trả lời rồi nhận xét. Không đưa đáp án trước khi tôi trả lời.</pre></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="grid g2">
+      <div class="card"><h3>Sản phẩm cần có</h3><p>Mục 2 trên phiếu La bàn: 4 phiên bản prompt, thay đổi chính của từng bản và một lỗi/thiếu sót của v0 đã được v2 khắc phục.</p>
+        <div class="check"><b>Kiểm tra kết quả:</b> chỉ ra được ít nhất một điểm cụ thể v2 tốt hơn v0 (đủ giả thiết, phản ví dụ có chứng minh, đúng trình độ), và mỗi thành viên trả lời được ít nhất một câu hỏi của v3.</div></div>
+      <div class="card tint"><h3>Sáu kỹ thuật tinh chỉnh</h3><ul class="clean">
+        <li><b>Chia nhỏ:</b> “Trước hết chỉ liệt kê giả thiết. Chưa giải.”</li>
+        <li><b>Từng bước:</b> “Mỗi bước nêu lý do suy ra.”</li>
+        <li><b>Ví dụ mẫu:</b> “Trình bày theo cùng cách lời giải mẫu này.”</li>
+        <li><b>Giả định:</b> “Liệt kê giả định mà đề bài không nêu.”</li>
+        <li><b>Phản biện:</b> “Tìm chỗ yếu nhất trong lời giải trên.”</li>
+        <li><b>Mức chắc chắn:</b> “Ghi mức chắc chắn và nguồn kiểm tra được.”</li></ul></div>
+    </div>
+  </section>
+  <div class="actions"><a class="btn btn-outline" href="tram-1.html">← Trạm 1</a><a class="btn btn-primary" href="tram-3.html">Trạm 3 →</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
