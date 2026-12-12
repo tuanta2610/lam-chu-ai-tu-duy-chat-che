@@ -1,4 +1,4 @@
-# Website tập huấn "Làm chủ Trí tuệ nhân tạo bằng Tư duy chặt chẽ"
+# Website tập huấn "Làm chủ Trí tuệ nhân tạo bằng Tư duy Toán học"
 
 Website tĩnh (HTML/CSS/JS thuần, không cần build) cho buổi tập huấn sinh viên Khoa Toán – Tin học, 13/12/2026.
 
@@ -7,13 +7,13 @@ Website tĩnh (HTML/CSS/JS thuần, không cần build) cho buổi tập huấn 
 | File | Nội dung |
 |---|---|
 | `index.html` | Trang chủ: tài liệu tải về, lịch trình 150 phút, 4 trạm thực hành, quy tắc, tài nguyên |
-| `ly-thuyet.html` | Tóm tắt 4 chuyên đề lý thuyết |
+| `ly-thuyet.html` | Mở đầu (quy trình 5 bước của tư duy toán học) và tóm tắt 4 chuyên đề |
 | `tram-1.html` … `tram-4.html` | 4 trạm thực hành (prompt chép sẵn, bảng chấm tự tính, checklist, quiz tình huống, trình tạo câu khai báo) |
 | `la-ban.html` | Hướng dẫn La bàn B–Đ–N–T và phiếu La bàn điền trực tuyến (lưu trên trình duyệt, chép / in kết quả) |
 | `thu-vien-prompt.html` | Thư viện prompt có tìm kiếm và lọc |
 | `cong-cu.html` | Bảng công cụ AI theo nhóm, có tìm kiếm và lọc |
 | `assets/` | `style.css`, `app.js` (header/nav dùng chung, nút chép, các công cụ tương tác) |
-| `files/` | Slide PPTX, phiếu La bàn DOCX, Tài liệu học viên DOCX |
+| `files/` | Slide PPTX và PDF, phiếu La bàn DOCX, Tài liệu học viên DOCX |
 
 ## Xem thử trên máy
 

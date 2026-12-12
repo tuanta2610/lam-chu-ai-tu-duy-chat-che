@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trạm 2 · Viết và tinh chỉnh prompt | Làm chủ AI bằng Tư duy chặt chẽ</title>
+<title>Trạm 2 · Viết và tinh chỉnh prompt | Làm chủ AI bằng Tư duy Toán học</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
@@ -14,7 +14,7 @@
   <div class="page-hero">
     <div class="kicker">Trạm 2 · 10:15 – 10:30 · Hướng B – Bài toán</div>
     <h1>Viết và tinh chỉnh prompt qua bốn phiên bản</h1>
-    <p class="mission"><strong>Nhiệm vụ:</strong> chọn một khái niệm Toán học, nâng prompt từ một dòng (v0) lên v3 và ghi lại mỗi lần thay đổi giúp kết quả tốt hơn ở đâu.</p>
+    <p class="mission"><strong>Nhiệm vụ:</strong> chọn môn và một khái niệm Toán học, đặt tiêu chí trước khi hỏi, nâng prompt từ một dòng (v0) lên v3 và ghi lại mỗi lần thay đổi giúp kết quả tốt hơn ở đâu.</p>
     <div class="actions"><a class="btn btn-light" href="#v0">Bắt đầu từ v0 ↓</a><a class="btn btn-ghost" href="ly-thuyet.html#prompt">Ôn cấu trúc V – B – Y – Đ →</a></div>
   </div>
 
@@ -23,8 +23,27 @@
       <li>Áp dụng cấu trúc Vai trò – Bối cảnh – Yêu cầu – Định dạng.</li>
       <li>Thêm ràng buộc kiểm chứng và phản hồi cụ thể để AI sửa.</li>
       <li>Dùng AI để kiểm tra mức hiểu của chính mình, không phải để chép bài.</li></ul></div>
-    <div class="card"><h3>Gợi ý khái niệm</h3><p>Hội tụ đều của dãy hàm · trị riêng và vectơ riêng · giá trị p (p-value) · độ phức tạp O lớn · không gian mêtric đầy đủ · hoặc một khái niệm nhóm đang học.</p></div>
+    <div class="card tint-gold"><h3>Trước khi hỏi, đặt tiêu chí</h3><p>Một lời giải thích tốt phải có gì? Ví dụ: định nghĩa chính xác, đủ giả thiết, một ví dụ, một phản ví dụ có chứng minh, đúng trình độ. Ghi vào phiếu và dùng để so sánh v0 – v3.</p></div>
   </div>
+
+  <section id="chon-mon">
+    <div class="kicker">Điền vào prompt v1</div>
+    <h2>Chọn môn, kiến thức nền và khái niệm</h2>
+    <p class="sub">Chọn một dòng (hoặc một khái niệm nhóm đang học) để điền vào [tên môn], [kiến thức nền] và [khái niệm]. Nên chọn khái niệm đã học nhưng chưa thật chắc: vừa có ích, vừa đủ hiểu để kiểm chứng câu trả lời của AI.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Lĩnh vực</th><th>[tên môn]</th><th>[kiến thức nền] – đã biết</th><th>[khái niệm] – chọn một</th></tr></thead>
+      <tbody>
+        <tr><td class="first">Giải tích</td><td>Giải tích 1</td><td>Giới hạn của dãy số và hàm số, hàm liên tục</td><td>Đạo hàm · Định lý giá trị trung bình Lagrange · Khai triển Taylor</td></tr>
+        <tr><td class="first">Giải tích</td><td>Giải tích 2</td><td>Chuỗi số và các tiêu chuẩn hội tụ, tích phân Riemann</td><td>Hội tụ đều của dãy hàm · Bán kính hội tụ của chuỗi lũy thừa · Tích phân suy rộng</td></tr>
+        <tr><td class="first">Đại số</td><td>Đại số tuyến tính</td><td>Ma trận, định thức, hệ phương trình tuyến tính</td><td>Hạng của ma trận · Trị riêng và vectơ riêng · Chéo hóa ma trận</td></tr>
+        <tr><td class="first">Đại số</td><td>Đại số đại cương</td><td>Tập hợp, ánh xạ, quan hệ tương đương, nhóm</td><td>Nhóm con chuẩn tắc · Đồng cấu nhóm và hạt nhân · Nhóm thương</td></tr>
+        <tr><td class="first">Xác suất – Thống kê</td><td>Xác suất</td><td>Biến cố, xác suất có điều kiện, biến ngẫu nhiên rời rạc</td><td>Công thức Bayes · Kỳ vọng và phương sai · Luật số lớn</td></tr>
+        <tr><td class="first">Xác suất – Thống kê</td><td>Thống kê</td><td>Trung bình mẫu, phương sai mẫu, phân phối chuẩn</td><td>Khoảng tin cậy · Giá trị p (p-value) · Sai lầm loại I và loại II</td></tr>
+        <tr><td class="first">Máy học</td><td>Nhập môn Máy học</td><td>Đại số tuyến tính, đạo hàm riêng, xác suất cơ bản</td><td>Gradient descent · Quá khớp và chính quy hóa · Kiểm định chéo (cross-validation)</td></tr>
+        <tr><td class="first">Máy học</td><td>Học sâu</td><td>Gradient descent, hàm mất mát, quy tắc dây chuyền</td><td>Lan truyền ngược (backpropagation) · Hàm softmax và cross-entropy · Hàm kích hoạt</td></tr>
+      </tbody></table></div>
+    <p style="font-size:14.5px"><b>Năm học:</b> điền đúng năm của bạn. Cùng một khái niệm, lời giải thích cho sinh viên năm 1 và năm 3 phải khác nhau – đó là lý do Bối cảnh quan trọng.</p>
+  </section>
 
   <section>
     <div class="step" id="v0">
@@ -35,15 +54,16 @@
     <div class="step">
       <div class="label">Bước 2 · v1</div><h3>Đủ Vai trò – Bối cảnh – Yêu cầu – Định dạng</h3>
       <div class="prompt"><div class="ptitle">Prompt v1</div><pre>Bạn là trợ giảng môn [tên môn], giải thích chặt chẽ nhưng dễ hiểu. Tôi là sinh viên năm [..] Khoa Toán – Tin học, đã biết [kiến thức nền] nhưng chưa hiểu rõ [khái niệm]. Hãy (1) phát biểu định nghĩa chính xác; (2) giải thích trực quan ý nghĩa; (3) cho một ví dụ và một phản ví dụ. Trình bày 3 mục có tiêu đề, công thức viết bằng LaTeX, tối đa 350 từ.</pre></div>
+      <div class="prompt light"><div class="ptitle">Ví dụ đã điền · Đại số tuyến tính</div><pre>Bạn là trợ giảng môn Đại số tuyến tính, giải thích chặt chẽ nhưng dễ hiểu. Tôi là sinh viên năm 1 Khoa Toán – Tin học, đã biết ma trận, định thức và hệ phương trình tuyến tính nhưng chưa hiểu rõ trị riêng và vectơ riêng. Hãy (1) phát biểu định nghĩa chính xác; (2) giải thích trực quan ý nghĩa; (3) cho một ví dụ và một phản ví dụ. Trình bày 3 mục có tiêu đề, công thức viết bằng LaTeX, tối đa 350 từ.</pre></div>
     </div>
     <div class="step">
       <div class="label">Bước 3 · v2</div><h3>Thêm ràng buộc kiểm chứng</h3>
-      <div class="prompt"><div class="ptitle">Bổ sung vào cuối prompt v1</div><pre>Nêu rõ mọi giả định bạn dùng. Với phản ví dụ, hãy chứng minh đầy đủ vì sao nó thỏa/không thỏa định nghĩa. Nếu không chắc chắn ở bước nào, hãy nói rõ. Không trích dẫn tài liệu nếu bạn không chắc tài liệu đó tồn tại. Cuối bài, tự kiểm tra lại toàn bộ và liệt kê những điểm cần người đọc tự xác minh.</pre></div>
+      <div class="prompt"><div class="ptitle">Bổ sung vào cuối prompt v1</div><pre>Nêu rõ mọi giả định bạn dùng. Xét các trường hợp biên của định nghĩa. Với phản ví dụ, hãy chứng minh đầy đủ vì sao nó thỏa/không thỏa định nghĩa. Nếu không chắc chắn ở bước nào, hãy nói rõ. Không trích dẫn tài liệu nếu bạn không chắc tài liệu đó tồn tại. Cuối bài, tự kiểm tra lại toàn bộ và liệt kê những điểm cần người đọc tự xác minh.</pre></div>
       <p>Người kiểm chứng đọc kết quả v2 như chấm bài. Nếu thấy lỗi, gửi một phản hồi <b>cụ thể</b>:</p>
       <div class="grid g3">
         <div class="prompt light"><div class="ptitle">Phản hồi mẫu</div><pre>Ở bước 2 bạn dùng tính liên tục của f. Giả thiết đó nằm ở đâu trong đề bài?</pre></div>
         <div class="prompt light"><div class="ptitle">Phản hồi mẫu</div><pre>Hãy viết lại phần giải thích cho người chưa học tôpô, giữ nguyên độ chặt chẽ.</pre></div>
-        <div class="prompt light"><div class="ptitle">Phản hồi mẫu</div><pre>Kiểm tra lại công thức với n = 1, 2, 3 và báo cho tôi kết quả từng trường hợp.</pre></div>
+        <div class="prompt light"><div class="ptitle">Phản hồi mẫu</div><pre>Kiểm tra lại công thức với n = 1, 2, 3 và báo cho tôi kết quả từng trường hợp.</pre><p style="font-size:13px;margin:6px 0 0">Lưu ý: vài giá trị chỉ bác bỏ được, không chứng minh được.</p></div>
       </div>
     </div>
     <div class="step">

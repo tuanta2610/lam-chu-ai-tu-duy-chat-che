@@ -1,4 +1,4 @@
-/* Làm chủ AI bằng Tư duy chặt chẽ — shared behaviour (no build step, GitHub Pages ready) */
+/* Làm chủ AI bằng Tư duy Toán học — shared behaviour (no build step, GitHub Pages ready) */
 (function () {
   "use strict";
   var NAV = [
@@ -19,7 +19,7 @@
   if (header) {
     header.innerHTML =
       '<div class="topbar"><div class="wrap">' +
-      '<a class="brand" href="index.html"><small>Khoa Toán – Tin học · ĐH KHTN</small><span class="sep"></span><strong>Làm chủ AI bằng Tư duy chặt chẽ</strong></a>' +
+      '<a class="brand" href="index.html"><small>Khoa Toán – Tin học · ĐH KHTN</small><span class="sep"></span><strong>Làm chủ AI bằng Tư duy Toán học</strong></a>' +
       '<span class="date">Tập huấn sinh viên · 13/12/2026</span></div></div>' +
       '<nav class="nav" aria-label="Điều hướng chính"><div class="wrap">' +
       NAV.map(function (n) { return '<a href="' + n[0] + '"' + (n[0] === here ? ' class="active" aria-current="page"' : "") + ">" + n[1] + "</a>"; }).join("") +
@@ -28,7 +28,7 @@
   var footer = document.getElementById("site-footer");
   if (footer) {
     footer.innerHTML =
-      '<div class="wrap notebar">Khoa Toán – Tin học, Trường Đại học Khoa học tự nhiên, ĐHQG-HCM · Chương trình tập huấn “Làm chủ Trí tuệ nhân tạo bằng Tư duy chặt chẽ”, 08:30 – 11:00, 13/12/2026. ' +
+      '<div class="wrap notebar">Khoa Toán – Tin học, Trường Đại học Khoa học tự nhiên, ĐHQG-HCM · Chương trình tập huấn “Làm chủ Trí tuệ nhân tạo bằng Tư duy Toán học”, 08:30 – 11:00, 13/12/2026. ' +
       "Quy tắc: không đưa thông tin cá nhân, đề thi hay dữ liệu chưa công bố vào công cụ AI; luôn đối chiếu với quy định hiện hành của Trường/Khoa và đề cương học phần.</div>";
   }
 
@@ -114,7 +114,7 @@
       el.addEventListener("input", function () { data[el.name] = el.value; localStorage.setItem(FK, JSON.stringify(data)); });
     });
     function summary() {
-      var lines = ["LA BÀN TƯ DUY CHẶT CHẼ – KẾT QUẢ NHÓM", ""];
+      var lines = ["LA BÀN TƯ DUY TOÁN HỌC – KẾT QUẢ NHÓM", ""];
       form.querySelectorAll("[name]").forEach(function (el) {
         var lab = form.querySelector('label[for="' + el.id + '"]');
         lines.push((lab ? lab.textContent : el.name) + ": " + (el.value || "—"));
