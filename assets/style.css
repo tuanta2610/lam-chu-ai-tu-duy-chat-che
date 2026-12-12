@@ -203,3 +203,40 @@ td.good { background: #ecf5f1; }
 }
 
 @media (max-width: 620px) { .table-wrap table { min-width: 640px; } }
+
+/* ---------- math & AI hero backgrounds (switchable) ---------- */
+:root { --hero-img: url(bg/neural.svg); }
+html[data-bg="formulas"] { --hero-img: url(bg/formulas.svg); }
+html[data-bg="loss"] { --hero-img: url(bg/loss.svg); }
+html[data-bg="matrix"] { --hero-img: url(bg/matrix.svg); }
+.hero, .page-hero {
+  position: relative; overflow: hidden; background-color: var(--navy);
+  background-image: linear-gradient(90deg, rgba(8,18,30,.90) 0%, rgba(8,18,30,.72) 42%, rgba(8,18,30,.18) 100%), var(--hero-img);
+  background-size: cover; background-position: center right;
+  transition: background-image .4s ease;
+}
+.page-hero { background-image: linear-gradient(90deg, rgba(8,18,30,.92) 0%, rgba(8,18,30,.78) 50%, rgba(8,18,30,.30) 100%), var(--hero-img); }
+.hero > *, .page-hero > * { position: relative; }
+.bg-switch { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 22px; font-size: 13px; }
+.bg-switch .lbl { color: #9fb0bd; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: 12px; margin-right: 4px; }
+.bg-switch label { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; padding: 4px 11px 4px 4px; border-radius: 99px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); color: #e6eef2; font-weight: 600; transition: background .2s, border-color .2s; }
+.bg-switch label:hover { background: rgba(255,255,255,.16); }
+.bg-switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.bg-switch .sw { width: 26px; height: 26px; border-radius: 50%; background-size: cover; background-position: 80% 50%; border: 2px solid rgba(255,255,255,.35); flex: none; }
+.bg-switch .sw-neural { background-image: url(bg/neural.svg); }
+.bg-switch .sw-formulas { background-image: url(bg/formulas.svg); }
+.bg-switch .sw-loss { background-image: url(bg/loss.svg); }
+.bg-switch .sw-matrix { background-image: url(bg/matrix.svg); }
+.bg-switch input:checked + .sw { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(217,164,65,.45); }
+.bg-switch input:checked ~ .t { color: var(--gold); }
+.bg-switch input:focus-visible + .sw { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 720px) { .bg-switch { justify-content: flex-start; } .bg-switch .t { display: none; } .bg-switch label { padding: 4px; } }
+
+/* ---------- language switch ---------- */
+.lang { display: inline-flex; border: 1px solid #4c6a7e; border-radius: 99px; overflow: hidden; margin-left: 14px; flex: none; }
+.lang a { color: #c9d3da; text-decoration: none; font-size: 12.5px; font-weight: 800; padding: 3px 11px; letter-spacing: .06em; }
+.lang a.on { background: var(--gold); color: var(--navy); }
+.lang a:not(.on):hover { color: #fff; background: rgba(255,255,255,.1); }
+@media (max-width: 900px) { .lang { margin-left: auto; } }
+@media print { .bg-switch, .lang { display: none !important; } }
+@media (max-width: 620px) { .doc { flex-wrap: wrap; } .doc .grow { flex: 1 1 calc(100% - 68px); } .doc .actions { width: 100%; } }

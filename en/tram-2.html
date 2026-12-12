@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Station 2 · Write and refine a prompt | Mastering AI with Mathematical Thinking</title>
+<link rel="alternate" hreflang="vi" href="../tram-2.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=4">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Station 2 · 10:15 – 10:30 · Direction B – Problem</div>
+    <h1>Write and refine a prompt in four versions</h1>
+    <p class="mission"><strong>Task:</strong> choose a course and a math concept, set your criteria before asking, raise the prompt from one line (v0) to v3 and record where each change made the result better.</p>
+    <div class="actions"><a class="btn btn-light" href="#v0">Start from v0 ↓</a><a class="btn btn-ghost" href="ly-thuyet.html#prompt">Review Role – Context – Request – Format →</a></div>
+  </div>
+
+  <div class="two">
+    <div class="card"><h3>You will learn to</h3><ul class="clean">
+      <li>Apply the Role – Context – Request – Format structure.</li>
+      <li>Add verification constraints and give specific feedback so the AI fixes errors.</li>
+      <li>Use AI to test your own understanding, not to copy answers.</li></ul></div>
+    <div class="card tint-gold"><h3>Before asking, set your criteria</h3><p>What must a good explanation contain? For example: a precise definition, all hypotheses, an example, a counterexample with proof, the right level. Write them on the worksheet and use them to compare v0 – v3.</p></div>
+  </div>
+
+  <section id="chon-mon">
+    <div class="kicker">Fill into prompt v1</div>
+    <h2>Choose a course, background knowledge and a concept</h2>
+    <p class="sub">Pick one row (or a concept your group is currently studying) to fill in [course], [background] and [concept]. Choose a concept you have studied but are not fully sure about: useful, and familiar enough for you to verify the AI’s answer.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Field</th><th>[course]</th><th>[background] – already known</th><th>[concept] – choose one</th></tr></thead>
+      <tbody>
+        <tr><td class="first">Calculus</td><td>Calculus 1</td><td>Limits of sequences and functions, continuous functions</td><td>Derivative · Lagrange mean value theorem · Taylor expansion</td></tr>
+        <tr><td class="first">Calculus</td><td>Calculus 2</td><td>Series and convergence tests, the Riemann integral</td><td>Uniform convergence of sequences of functions · Radius of convergence of power series · Improper integrals</td></tr>
+        <tr><td class="first">Algebra</td><td>Linear Algebra</td><td>Matrices, determinants, systems of linear equations</td><td>Rank of a matrix · Eigenvalues and eigenvectors · Diagonalisation</td></tr>
+        <tr><td class="first">Algebra</td><td>Abstract Algebra</td><td>Sets, maps, equivalence relations, groups</td><td>Normal subgroups · Group homomorphisms and kernels · Quotient groups</td></tr>
+        <tr><td class="first">Probability &amp; Statistics</td><td>Probability</td><td>Events, conditional probability, discrete random variables</td><td>Bayes’ formula · Expectation and variance · Law of large numbers</td></tr>
+        <tr><td class="first">Probability &amp; Statistics</td><td>Statistics</td><td>Sample mean, sample variance, the normal distribution</td><td>Confidence intervals · p-values · Type I and Type II errors</td></tr>
+        <tr><td class="first">Machine Learning</td><td>Introduction to Machine Learning</td><td>Linear algebra, partial derivatives, basic probability</td><td>Gradient descent · Overfitting and regularisation · Cross-validation</td></tr>
+        <tr><td class="first">Machine Learning</td><td>Deep Learning</td><td>Gradient descent, loss functions, the chain rule</td><td>Backpropagation · Softmax and cross-entropy · Activation functions</td></tr>
+      </tbody></table></div>
+    <p style="font-size:14.5px"><b>Year of study:</b> fill in your actual year. The same concept must be explained differently to a first-year and a third-year student – that is why Context matters.</p>
+  </section>
+
+  <section>
+    <div class="step" id="v0">
+      <div class="label">Step 1 · v0</div><h3>One-line prompt</h3>
+      <div class="prompt"><div class="ptitle">Prompt v0</div><pre>Explain [concept].</pre></div>
+      <p>Read the result. Is it at your level? Does it have an example? Is there anything you cannot check?</p>
+    </div>
+    <div class="step">
+      <div class="label">Step 2 · v1</div><h3>Full Role – Context – Request – Format</h3>
+      <div class="prompt"><div class="ptitle">Prompt v1</div><pre>You are a teaching assistant for [course], rigorous but easy to follow. I am a year-[..] student in the Faculty of Mathematics and Computer Science; I know [background] but I do not yet clearly understand [concept]. Please (1) state the precise definition; (2) explain the intuitive meaning; (3) give one example and one counterexample. Use 3 sections with headings, write formulas in LaTeX, at most 350 words.</pre></div>
+      <div class="prompt light"><div class="ptitle">Filled-in example · Linear Algebra</div><pre>You are a teaching assistant for Linear Algebra, rigorous but easy to follow. I am a first-year student in the Faculty of Mathematics and Computer Science; I know matrices, determinants and systems of linear equations but I do not yet clearly understand eigenvalues and eigenvectors. Please (1) state the precise definition; (2) explain the intuitive meaning; (3) give one example and one counterexample. Use 3 sections with headings, write formulas in LaTeX, at most 350 words.</pre></div>
+    </div>
+    <div class="step">
+      <div class="label">Step 3 · v2</div><h3>Add verification constraints</h3>
+      <div class="prompt"><div class="ptitle">Append to the end of prompt v1</div><pre>State every assumption you use. Consider the edge cases of the definition. For the counterexample, prove in full why it does/does not satisfy the definition. If you are unsure at any step, say so. Do not cite any document unless you are sure it exists. At the end, re-check everything and list the points the reader should verify independently.</pre></div>
+      <p>The verifier reads the v2 answer like grading a paper. If there is an error, send <b>specific</b> feedback:</p>
+      <div class="grid g3">
+        <div class="prompt light"><div class="ptitle">Sample feedback</div><pre>In step 2 you use the continuity of f. Where is that hypothesis in the problem?</pre></div>
+        <div class="prompt light"><div class="ptitle">Sample feedback</div><pre>Rewrite the explanation for someone who has not studied topology, keeping the same rigour.</pre></div>
+        <div class="prompt light"><div class="ptitle">Sample feedback</div><pre>Check the formula again for n = 1, 2, 3 and report the result for each case.</pre><p style="font-size:13px;margin:6px 0 0">Note: a few values can only refute, never prove.</p></div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="label">Step 4 · v3</div><h3>Socratic tutor: the AI tests you</h3>
+      <div class="prompt"><div class="ptitle">Prompt v3</div><pre>Now act as an examiner. Ask me 3 questions in turn (easy to hard) to check whether I really understand [concept]. Ask only one question per turn, wait for my answer, then comment. Do not give the answer before I reply.</pre></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="grid g2">
+      <div class="card"><h3>Product</h3><p>Section 2 of the Compass worksheet: 4 prompt versions, the main change in each, and one error/gap in v0 that v2 fixed.</p>
+        <div class="check"><b>Self-check:</b> name at least one concrete way v2 is better than v0 (all hypotheses, a proven counterexample, the right level), and every member answers at least one of v3’s questions.</div></div>
+      <div class="card tint"><h3>Six refinement techniques</h3><ul class="clean">
+        <li><b>Break it down:</b> “First, only list the hypotheses. Don’t solve yet.”</li>
+        <li><b>Step by step:</b> “Justify every step.”</li>
+        <li><b>Worked example:</b> “Present it the same way as this model solution.”</li>
+        <li><b>Assumptions:</b> “List the assumptions the problem does not state.”</li>
+        <li><b>Critique:</b> “Find the weakest point in the solution above.”</li>
+        <li><b>Confidence:</b> “State your confidence and a source I can check.”</li></ul></div>
+    </div>
+  </section>
+  <div class="actions"><a class="btn btn-outline" href="tram-1.html">← Station 1</a><a class="btn btn-primary" href="tram-3.html">Station 3 →</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../assets/app.js?v=4"></script>
+</body>
+</html>

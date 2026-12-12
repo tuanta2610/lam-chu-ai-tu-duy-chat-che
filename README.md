@@ -12,8 +12,10 @@ Website tĩnh (HTML/CSS/JS thuần, không cần build) cho buổi tập huấn 
 | `la-ban.html` | Hướng dẫn La bàn B–Đ–N–T và phiếu La bàn điền trực tuyến (lưu trên trình duyệt, chép / in kết quả) |
 | `thu-vien-prompt.html` | Thư viện prompt có tìm kiếm và lọc |
 | `cong-cu.html` | Bảng công cụ AI theo nhóm, có tìm kiếm và lọc |
-| `assets/` | `style.css`, `app.js` (header/nav dùng chung, nút chép, các công cụ tương tác) |
+| `assets/` | `style.css`, `app.js` (header/nav dùng chung song ngữ, nút chép, chọn hình nền, các công cụ tương tác) |
 | `files/` | Slide PPTX và PDF, phiếu La bàn DOCX, Tài liệu học viên DOCX |
+| `en/` | Bản tiếng Anh của 9 trang (cùng tên file). Tiếng Việt là mặc định ở gốc; nút **VI / EN** ở thanh trên cùng chuyển qua lại, giữ nguyên trang đang xem |
+| `assets/bg/` | 4 hình nền SVG chủ đề Toán – AI: `neural`, `formulas`, `loss`, `matrix`. Người xem chọn bằng nút radio ở khung đầu mỗi trang; lựa chọn lưu trong trình duyệt |
 
 ## Xem thử trên máy
 
@@ -32,3 +34,8 @@ Mở http://127.0.0.1:8765
 4. Sau 1–2 phút, site có địa chỉ `https://<tên-tài-khoản>.github.io/<tên-repo>/`.
 
 File `.nojekyll` đã có sẵn để GitHub Pages phục vụ nguyên trạng các file.
+
+## Khi sửa nội dung
+
+- Sửa trang tiếng Việt thì sửa luôn trang cùng tên trong `en/` (trong `en/`, đường dẫn tới tài nguyên là `../assets/` và `../files/`).
+- Sau khi sửa `style.css` hoặc `app.js`, tăng số `?v=` trong thẻ `<link>`/`<script>` của mọi trang để trình duyệt tải bản mới.

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematical Thinking Compass | Mastering AI with Mathematical Thinking</title>
+<link rel="alternate" hreflang="vi" href="../la-ban.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=4">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Group exercise · 60 minutes · all four directions</div>
+    <h1>Mathematical Thinking Compass</h1>
+    <p class="mission">A way to remember the 5-step process of working with AI like solving a math problem: steps 1–3 → <b>B</b>, step 4 → <b>Đ</b>, step 5 → <b>N</b> and <b>T</b> (the letters are Vietnamese initials).<br><strong>Task:</strong> go through the four stations and record evidence that your group asked the right questions, verified all the way, used AI according to the rules – and understands the results yourselves.</p>
+    <div class="actions"><a class="btn btn-light" href="#phieu">Fill in online ↓</a><a class="btn btn-ghost" href="../files/La_ban_Tu_duy_Toan_hoc_Compass_Exercise.docx" download>Download paper worksheet (DOCX, Vietnamese) ↓</a></div>
+  </div>
+
+  <section>
+    <div class="kicker">Four directions</div>
+    <h2>Every time you use AI, ask yourself four questions</h2>
+    <div class="card">
+      <div class="dir" id="B"><span class="letter">B</span><div><h3>Problem <span style="font-weight:600;color:var(--muted);font-size:15px">(Bài toán)</span></h3><p>What are my goal, hypotheses and criteria? Which tool fits? Is the question clear enough, with all its hypotheses?</p><div class="tags" style="color:var(--teal);font-weight:700;font-size:13px">Talks 1–2 · <a href="tram-2.html">Station 2</a></div></div></div>
+      <div class="dir" id="D"><span class="letter gold">Đ</span><div><h3>Cross-check <span style="font-weight:600;color:var(--muted);font-size:15px">(Đối chiếu)</span></h3><p>What source is this claim based on? Have I tried counterexamples, edge cases and an independent method?</p><div style="color:var(--teal);font-weight:700;font-size:13px">Talk 3 · <a href="tram-1.html">Station 1</a>, <a href="tram-3.html">Station 3</a></div></div></div>
+      <div class="dir" id="N"><span class="letter">N</span><div><h3>Principles <span style="font-weight:600;color:var(--muted);font-size:15px">(Nguyên tắc)</span></h3><p>Is using AI allowed here? Have I cited and disclosed everything?</p><div style="color:var(--teal);font-weight:700;font-size:13px">Talk 4 · <a href="tram-4.html">Station 4</a></div></div></div>
+      <div class="dir" id="T"><span class="letter gold">T</span><div><h3>Autonomy <span style="font-weight:600;color:var(--muted);font-size:15px">(Tự chủ)</span></h3><p>Can I explain it again myself? If AI were gone tomorrow, could I redo it?</p><div style="color:var(--teal);font-weight:700;font-size:13px">Talk 4 · Personal guide</div></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="grid g3">
+      <div class="card"><h3>How it runs</h3><p>Groups of 2–3, 4 stations × 15 minutes. The organisers keep time and show each station’s slide.</p></div>
+      <div class="card"><h3>Three roles</h3><p><b>Asker</b> writes the prompts · <b>Verifier</b> cross-checks and recomputes · <b>Recorder</b> fills in the worksheet. Rotate after each station.</p></div>
+      <div class="card"><h3>What to submit</h3><p>The paper worksheet, a photo of it, or the text copied from the online worksheet below.</p></div>
+    </div>
+  </section>
+
+  <section id="phieu">
+    <div class="kicker">Saved automatically in this browser · sent nowhere</div>
+    <h2>Online Compass worksheet</h2>
+    <p class="sub">Your answers are stored only in your browser. When you are done, click “Copy results” to paste them into the submission email/form, or “Print / Save PDF”.</p>
+    <form class="form" id="compass-form" onsubmit="return false">
+      <div class="card">
+        <span class="pill">Group information</span>
+        <div class="grid g3">
+          <div><label for="f-names">Names / group members</label><input type="text" id="f-names" name="names"></div>
+          <div><label for="f-group">Group / student IDs</label><input type="text" id="f-group" name="group"></div>
+          <div><label for="f-tools">Tools A and B (name, version)</label><input type="text" id="f-tools" name="tools"></div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <span class="pill">1 · Compare two tools · Direction Đ</span>
+        <div class="grid g2">
+          <div><label for="f-1q">Questions chosen and scores (A / B, out of 10)</label><textarea id="f-1q" name="t1_scores" placeholder="e.g. Q2 – A: 9/10, B: 4/10; Q5 – A: 8/10, B: 8/10"></textarea></div>
+          <div><label for="f-1v">Correct answer and how you verified it</label><textarea id="f-1v" name="t1_verify"></textarea></div>
+        </div>
+        <label for="f-1e">One AI error → feedback sent → how did the AI fix it? Did you re-verify?</label><textarea id="f-1e" name="t1_error"></textarea>
+        <a href="tram-1.html" style="font-size:14px">Open Station 1 (with self-scoring rubric) →</a>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <span class="pill">2 · Write and refine a prompt · Direction B</span>
+        <label for="f-2c">Course and concept chosen, and your criteria for a good explanation (set before asking)</label><input type="text" id="f-2c" name="t2_concept">
+        <div class="grid g2">
+          <div><label for="f-2v1">v1 · what was added, how the result changed</label><textarea id="f-2v1" name="t2_v1"></textarea></div>
+          <div><label for="f-2v2">v2 · verification constraints added, their effect</label><textarea id="f-2v2" name="t2_v2"></textarea></div>
+        </div>
+        <label for="f-2fix">One error/gap in v0 that v2 fixed</label><textarea id="f-2fix" name="t2_fix"></textarea>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <span class="pill">3 · Summarise and check against the source · Direction Đ</span>
+        <div class="grid g2">
+          <div><label for="f-3s">Correct key points (/8)</label><input type="text" id="f-3s" name="t3_score"></div>
+          <div><label for="f-3p">Summary prompt used (short)</label><input type="text" id="f-3p" name="t3_prompt"></div>
+        </div>
+        <label for="f-3e">Error table: AI wrote… / The source says… / Type (Missing – Wrong – Added)</label><textarea id="f-3e" name="t3_errors" style="min-height:120px"></textarea>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <span class="pill gold">4 · Cases and AI disclosure · Direction N</span>
+        <label for="f-4v">Verdicts A–F with short reasons</label><textarea id="f-4v" name="t4_verdicts" placeholder="A: … because …&#10;B: … because …"></textarea>
+        <label for="f-4d">AI disclosure statement (complete: tool · purpose · scope · responsibility)</label><textarea id="f-4d" name="t4_declaration"></textarea>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <span class="pill gold">5 · Personal guide · Direction T</span>
+        <div class="grid g3">
+          <div><label for="f-5a">One thing I will ALWAYS verify</label><textarea id="f-5a" name="t5_always"></textarea></div>
+          <div><label for="f-5b">One thing I will NEVER hand over to AI</label><textarea id="f-5b" name="t5_never"></textarea></div>
+          <div><label for="f-5c">One autonomy habit I start this week</label><textarea id="f-5c" name="t5_habit"></textarea></div>
+        </div>
+      </div>
+      <div class="actions no-print" style="margin-top:18px">
+        <button class="btn btn-primary" type="button" id="compass-copy">Copy results</button>
+        <button class="btn btn-outline" type="button" id="compass-print">Print / Save PDF</button>
+        <button class="btn btn-outline" type="button" id="compass-reset">Clear worksheet</button>
+      </div>
+    </form>
+  </section>
+
+  <section>
+    <div class="card tint"><h3>Check your result</h3><p style="margin:0">If a student from another group read your worksheet, would they know where the AI was wrong, how your group verified it, and how the AI use in the work was disclosed?</p></div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="../assets/app.js?v=4"></script>
+</body>
+</html>

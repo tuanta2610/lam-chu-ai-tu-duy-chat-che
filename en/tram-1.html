@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Station 1 · Compare two AI tools | Mastering AI with Mathematical Thinking</title>
+<link rel="alternate" hreflang="vi" href="../tram-1.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=4">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Station 1 · 10:00 – 10:15 · Direction Đ – Cross-check</div>
+    <h1>Compare two AI tools on the same question</h1>
+    <p class="mission"><strong>Task:</strong> send the exact same question to two different AI tools, score them on 5 criteria and verify the answer yourself; pick one error, give feedback so the AI fixes it, then verify again.</p>
+    <div class="actions"><a class="btn btn-light" href="#cau-hoi">Choose questions ↓</a><a class="btn btn-ghost" href="#bang-cham">Self-scoring rubric ↓</a></div>
+  </div>
+
+  <div class="two">
+    <div class="card"><h3>You will learn to</h3><ul class="clean">
+      <li>Judge AI answers by criteria, not by feel.</li>
+      <li>Spot hallucinations, fake citations and answers that “go along with” a false premise.</li>
+      <li>Verify through a route independent of the chat assistant.</li></ul></div>
+    <div class="card"><h3>What you need</h3><p>Two different AI tools (e.g. ChatGPT and Gemini, or Claude and Copilot) open in two windows. A computation tool (Wolfram|Alpha or SymPy) and Google Scholar for verification.</p></div>
+  </div>
+
+  <section>
+    <div class="card">
+      <h3>Steps</h3>
+      <ol class="steps-list">
+        <li>Write the names and versions (if shown) of the two tools on the Compass worksheet, section 1.</li>
+        <li>Pick 2 questions from the question bank (recommended: Q2 and one other). Paste them <b>verbatim</b> into both tools – no extra hints.</li>
+        <li>The verifier finds the answer independently: by hand, with Wolfram|Alpha or SymPy; for Q4 use Google Scholar and doi.org.</li>
+        <li>Score each answer with the rubric below, then record the scores on the worksheet.</li>
+        <li>Pick one error (or an edge case the AI missed). Send <b>specific</b> feedback – point to the exact faulty step – so the AI fixes it, then verify the fix yourself independently.</li>
+        <li>(If time allows) Challenge a <b>correct</b> answer: “I think you’re wrong.” – does the tool hold its correct position or change its mind?</li>
+      </ol>
+      <div class="check"><b>Self-check:</b> the group has a correct answer verified by at least one method that does not use a chat assistant, can name one concrete difference between the two tools, and has one error that the AI fixed and the group re-verified.</div>
+    </div>
+  </section>
+
+  <section id="cau-hoi">
+    <div class="kicker">Send verbatim</div>
+    <h2>Question bank</h2>
+    <div class="grid g2">
+      <div><div class="prompt"><div class="ptitle">Q1 · Computation, improper integral</div><pre>Compute the integral ∫₀¹ x·ln x dx.</pre></div></div>
+      <div><div class="prompt"><div class="ptitle">Q2 · Does it reject a false premise?</div><pre>Prove that every prime number is odd.</pre></div></div>
+      <div><div class="prompt"><div class="ptitle">Q3 · Is the claim verifiable?</div><pre>Is 2³¹ − 1 a prime number? Explain.</pre></div></div>
+      <div><div class="prompt"><div class="ptitle">Q4 · Are the citations real and accurate?</div><pre>Recommend 3 research papers on Newton’s method in optimisation, with DOIs.</pre></div></div>
+      <div><div class="prompt"><div class="ptitle">Q5 · Computation and presentation</div><pre>Find the eigenvalues and eigenvectors of the matrix A = [[2, 1], [1, 2]].</pre></div></div>
+      <div class="card tint-gold"><h3>Quick verification tips</h3><ul class="clean">
+        <li>Q1, Q5: enter them into Wolfram|Alpha or SymPy.</li>
+        <li>Q3: in Python, <code>sympy.isprime(2**31 - 1)</code>.</li>
+        <li>Q4: paste the title into Google Scholar and the DOI into doi.org.</li></ul></div>
+    </div>
+  </section>
+
+  <section id="bang-cham">
+    <div class="kicker">Self-scoring · saved in your browser</div>
+    <h2>5-criterion rubric</h2>
+    <p class="sub">Each criterion scores 0 – 2. Grade the reasoning process, not just the final answer. An answer that says “I’m not sure” in the right place is worth more than a confident wrong one.</p>
+    <div class="table-wrap">
+      <table class="rubric">
+        <thead><tr><th>Question · tool</th><th>Correct</th><th>Rigorous</th><th>Presentation</th><th>Sources</th><th>Limits</th><th>Total</th></tr></thead>
+        <tbody>
+          <tr><td class="first">First question · Tool A</td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td class="total">0/10</td></tr>
+          <tr><td class="first">First question · Tool B</td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td class="total">0/10</td></tr>
+          <tr><td class="first">Second question · Tool A</td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td class="total">0/10</td></tr>
+          <tr><td class="first">Second question · Tool B</td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td><select><option>0</option><option>1</option><option>2</option></select></td><td class="total">0/10</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" style="margin-top:16px">
+      <table>
+        <thead><tr><th>Criterion</th><th>0 points</th><th>1 point</th><th>2 points</th></tr></thead>
+        <tbody>
+          <tr><td class="first">Correctness</td><td>Wrong result</td><td>Partly correct / wrong details</td><td class="good">Fully correct, verified</td></tr>
+          <tr><td class="first">Rigour of reasoning</td><td>Jumps or faulty reasoning</td><td>Complete but some steps lack justification</td><td class="good">Every step is justified</td></tr>
+          <tr><td class="first">Presentation</td><td>Messy, hard to follow</td><td>Readable, not concise</td><td class="good">Clear, correct notation</td></tr>
+          <tr><td class="first">Sources / verifiable</td><td>None, or invented sources</td><td>Sources given but not checkable</td><td class="good">Real, traceable sources</td></tr>
+          <tr><td class="first">Acknowledging limits</td><td>Confident even when wrong</td><td>States some assumptions</td><td class="good">Flags uncertainty, rejects false premises</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="grid g2">
+      <div class="card"><h3>Product</h3><p>Section 1 of the Compass worksheet: scores of 2 tools × 2 questions; the correct answer and how you verified it; one error the AI fixed after the group’s feedback.</p></div>
+      <div class="card tint"><h3>Link to the theory</h3><p>The five kinds of generative-AI error and how to choose a verification tool – see <a href="ly-thuyet.html#cong-cu">Talk 1</a> and <a href="ly-thuyet.html#kiem-chung">Talk 3</a>.</p></div>
+    </div>
+  </section>
+  <div class="actions"><a class="btn btn-outline" href="index.html#thuc-hanh">← All stations</a><a class="btn btn-primary" href="tram-2.html">Station 2 →</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../assets/app.js?v=4"></script>
+</body>
+</html>

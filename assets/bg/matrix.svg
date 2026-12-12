@@ -1,0 +1,365 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" preserveAspectRatio="xMidYMid slice">
+<defs><radialGradient id="g" cx="78%" cy="35%" r="95%"><stop offset="0" stop-color="#3a2a6e"/><stop offset=".55" stop-color="#1a1a46"/><stop offset="1" stop-color="#0b0b22"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#9fd8ff" fill-opacity=".10"/></pattern>
+</defs>
+<rect width="1600" height="720" fill="url(#g)"/>
+<rect width="1600" height="720" fill="url(#dots)"/>
+<rect x="1040" y="140" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1074" y="140" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1108" y="140" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1142" y="140" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1176" y="140" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1210" y="140" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1244" y="140" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1278" y="140" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1312" y="140" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1346" y="140" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1380" y="140" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1414" y="140" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1040" y="174" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.75"/>
+<rect x="1074" y="174" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1108" y="174" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1142" y="174" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1176" y="174" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1210" y="174" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1244" y="174" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1278" y="174" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1312" y="174" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1346" y="174" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1380" y="174" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1414" y="174" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1040" y="208" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.58"/>
+<rect x="1074" y="208" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.25"/>
+<rect x="1108" y="208" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1142" y="208" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1176" y="208" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1210" y="208" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1244" y="208" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1278" y="208" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1312" y="208" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1346" y="208" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1380" y="208" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1414" y="208" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1040" y="242" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.58"/>
+<rect x="1074" y="242" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.32"/>
+<rect x="1108" y="242" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.46"/>
+<rect x="1142" y="242" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1176" y="242" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1210" y="242" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1244" y="242" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1278" y="242" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1312" y="242" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1346" y="242" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1380" y="242" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1414" y="242" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1040" y="276" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.33"/>
+<rect x="1074" y="276" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.19"/>
+<rect x="1108" y="276" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.30"/>
+<rect x="1142" y="276" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.64"/>
+<rect x="1176" y="276" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1210" y="276" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1244" y="276" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1278" y="276" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1312" y="276" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1346" y="276" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1380" y="276" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1414" y="276" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1040" y="310" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.68"/>
+<rect x="1074" y="310" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.20"/>
+<rect x="1108" y="310" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.28"/>
+<rect x="1142" y="310" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.54"/>
+<rect x="1176" y="310" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.57"/>
+<rect x="1210" y="310" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1244" y="310" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1278" y="310" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1312" y="310" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1346" y="310" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1380" y="310" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1414" y="310" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1040" y="344" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.14"/>
+<rect x="1074" y="344" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.11"/>
+<rect x="1108" y="344" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.20"/>
+<rect x="1142" y="344" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.24"/>
+<rect x="1176" y="344" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.23"/>
+<rect x="1210" y="344" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.28"/>
+<rect x="1244" y="344" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1278" y="344" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1312" y="344" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1346" y="344" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1380" y="344" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1414" y="344" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1040" y="378" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.33"/>
+<rect x="1074" y="378" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.11"/>
+<rect x="1108" y="378" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.12"/>
+<rect x="1142" y="378" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.20"/>
+<rect x="1176" y="378" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.22"/>
+<rect x="1210" y="378" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.41"/>
+<rect x="1244" y="378" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.52"/>
+<rect x="1278" y="378" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1312" y="378" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1346" y="378" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1380" y="378" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1414" y="378" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1040" y="412" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.49"/>
+<rect x="1074" y="412" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.09"/>
+<rect x="1108" y="412" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.10"/>
+<rect x="1142" y="412" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.16"/>
+<rect x="1176" y="412" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.24"/>
+<rect x="1210" y="412" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.32"/>
+<rect x="1244" y="412" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.36"/>
+<rect x="1278" y="412" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.55"/>
+<rect x="1312" y="412" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1346" y="412" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1380" y="412" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1414" y="412" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1040" y="446" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.28"/>
+<rect x="1074" y="446" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.09"/>
+<rect x="1108" y="446" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.11"/>
+<rect x="1142" y="446" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.12"/>
+<rect x="1176" y="446" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.13"/>
+<rect x="1210" y="446" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.25"/>
+<rect x="1244" y="446" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.34"/>
+<rect x="1278" y="446" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.36"/>
+<rect x="1312" y="446" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.62"/>
+<rect x="1346" y="446" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1380" y="446" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1414" y="446" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1040" y="480" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.22"/>
+<rect x="1074" y="480" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.07"/>
+<rect x="1108" y="480" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1142" y="480" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.09"/>
+<rect x="1176" y="480" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.09"/>
+<rect x="1210" y="480" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.10"/>
+<rect x="1244" y="480" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.16"/>
+<rect x="1278" y="480" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.27"/>
+<rect x="1312" y="480" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.24"/>
+<rect x="1346" y="480" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.50"/>
+<rect x="1380" y="480" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1414" y="480" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1040" y="514" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.13"/>
+<rect x="1074" y="514" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.07"/>
+<rect x="1108" y="514" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.07"/>
+<rect x="1142" y="514" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1176" y="514" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.08"/>
+<rect x="1210" y="514" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.11"/>
+<rect x="1244" y="514" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.13"/>
+<rect x="1278" y="514" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.15"/>
+<rect x="1312" y="514" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.28"/>
+<rect x="1346" y="514" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.41"/>
+<rect x="1380" y="514" width="31" height="31" rx="4" fill="#5fd3c0" fill-opacity="0.33"/>
+<rect x="1414" y="514" width="31" height="31" rx="4" fill="#f0b84d" fill-opacity="0.76"/>
+<rect x="1032" y="132" width="421" height="421" rx="10" fill="none" stroke="#7fe0cf" stroke-opacity=".35"/>
+<path d="M640 180 h-14 v300 h14 M930 180 h14 v300 h-14" fill="none" stroke="#cfe9ff" stroke-opacity=".28" stroke-width="3"/>
+<text x="652" y="216" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">-0.25</text>
+<text x="722" y="216" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.14</text>
+<text x="792" y="216" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.76</text>
+<text x="862" y="216" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.59</text>
+<text x="652" y="264" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.89</text>
+<text x="722" y="264" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">-0.07</text>
+<text x="792" y="264" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.30</text>
+<text x="862" y="264" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">-0.59</text>
+<text x="652" y="312" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.44</text>
+<text x="722" y="312" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.64</text>
+<text x="792" y="312" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.28</text>
+<text x="862" y="312" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.44</text>
+<text x="652" y="360" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">-0.57</text>
+<text x="722" y="360" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.80</text>
+<text x="792" y="360" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.96</text>
+<text x="862" y="360" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.95</text>
+<text x="652" y="408" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.07</text>
+<text x="722" y="408" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.58</text>
+<text x="792" y="408" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">-0.36</text>
+<text x="862" y="408" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.82</text>
+<text x="652" y="456" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">+0.71</text>
+<text x="722" y="456" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">-0.30</text>
+<text x="792" y="456" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">-0.83</text>
+<text x="862" y="456" font-family="Menlo, Consolas, monospace" font-size="20" fill="#cfe9ff" fill-opacity=".22">-0.12</text>
+<text x="880" y="507" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="880" y="533" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="880" y="559" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">0</text>
+<text x="880" y="585" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">1</text>
+<text x="880" y="611" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="880" y="637" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="880" y="663" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">1</text>
+<text x="1099" y="643" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="1099" y="669" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="1099" y="695" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="1099" y="721" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1099" y="747" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="1099" y="773" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">1</text>
+<text x="1099" y="799" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">1</text>
+<text x="1330" y="317" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="1330" y="343" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="1330" y="369" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="1330" y="395" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1330" y="421" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">1</text>
+<text x="1361" y="691" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="1361" y="717" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="1361" y="743" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">0</text>
+<text x="1361" y="769" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">1</text>
+<text x="1361" y="795" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="1361" y="821" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="1361" y="847" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">1</text>
+<text x="1361" y="873" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.26">0</text>
+<text x="861" y="-160" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="861" y="-134" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="861" y="-108" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">0</text>
+<text x="861" y="-82" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="861" y="-56" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="861" y="-30" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">1</text>
+<text x="861" y="-4" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">1</text>
+<text x="1473" y="536" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="1473" y="562" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="1473" y="588" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="1473" y="614" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">1</text>
+<text x="1473" y="640" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="1473" y="666" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">1</text>
+<text x="1473" y="692" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">1</text>
+<text x="1441" y="661" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="1441" y="687" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="1441" y="713" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">0</text>
+<text x="1441" y="739" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">1</text>
+<text x="1441" y="765" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="1441" y="791" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">1</text>
+<text x="1441" y="817" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">0</text>
+<text x="1123" y="699" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="1123" y="725" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="1123" y="751" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">0</text>
+<text x="1123" y="777" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1099" y="96" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="1099" y="122" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="1099" y="148" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">0</text>
+<text x="1099" y="174" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">1</text>
+<text x="1099" y="200" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="1099" y="226" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">1</text>
+<text x="1148" y="445" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="1148" y="471" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="1148" y="497" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="1148" y="523" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1148" y="549" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="1148" y="575" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="1148" y="601" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">0</text>
+<text x="1362" y="363" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="1362" y="389" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="1362" y="415" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="1362" y="441" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1362" y="467" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">1</text>
+<text x="1362" y="493" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">1</text>
+<text x="1362" y="519" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">0</text>
+<text x="1362" y="545" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.26">0</text>
+<text x="1362" y="571" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.29">0</text>
+<text x="1362" y="597" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.32">0</text>
+<text x="214" y="20" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="214" y="46" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="214" y="72" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="214" y="98" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="214" y="124" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">1</text>
+<text x="214" y="150" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">1</text>
+<text x="214" y="176" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">0</text>
+<text x="214" y="202" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.26">0</text>
+<text x="214" y="228" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.29">1</text>
+<text x="1005" y="535" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="1005" y="561" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="1005" y="587" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="1005" y="613" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1128" y="384" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="1128" y="410" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="1128" y="436" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="1128" y="462" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1128" y="488" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="1128" y="514" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="1219" y="364" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="1219" y="390" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="1219" y="416" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">0</text>
+<text x="1219" y="442" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1219" y="468" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="1219" y="494" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="1219" y="520" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">0</text>
+<text x="1219" y="546" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.26">0</text>
+<text x="1584" y="653" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="1584" y="679" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="1584" y="705" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="1584" y="731" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1224" y="101" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="1224" y="127" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="1224" y="153" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="1224" y="179" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1224" y="205" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">1</text>
+<text x="1224" y="231" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="1224" y="257" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">0</text>
+<text x="1351" y="-33" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="1351" y="-7" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="1351" y="19" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="1351" y="45" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1351" y="71" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="1351" y="97" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="1351" y="123" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">0</text>
+<text x="518" y="-122" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="518" y="-96" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="518" y="-70" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="518" y="-44" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">1</text>
+<text x="518" y="-18" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">1</text>
+<text x="518" y="8" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="518" y="34" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">0</text>
+<text x="518" y="60" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.26">1</text>
+<text x="518" y="86" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.29">0</text>
+<text x="518" y="112" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.32">1</text>
+<text x="1408" y="439" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="1408" y="465" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="1408" y="491" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="1408" y="517" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="1408" y="543" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="1408" y="569" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="1408" y="595" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">1</text>
+<text x="1408" y="621" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.26">1</text>
+<text x="1408" y="647" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.29">1</text>
+<text x="1408" y="673" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.32">0</text>
+<text x="17" y="127" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="17" y="153" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="17" y="179" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="17" y="205" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">1</text>
+<text x="17" y="231" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">1</text>
+<text x="17" y="257" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="17" y="283" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">1</text>
+<text x="17" y="309" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.26">0</text>
+<text x="17" y="335" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.29">0</text>
+<text x="623" y="720" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="623" y="746" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="623" y="772" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="623" y="798" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="623" y="824" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="623" y="850" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="623" y="876" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">0</text>
+<text x="623" y="902" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.26">1</text>
+<text x="623" y="928" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.29">1</text>
+<text x="642" y="-154" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="642" y="-128" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="642" y="-102" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">0</text>
+<text x="642" y="-76" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">1</text>
+<text x="642" y="-50" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">1</text>
+<text x="441" y="114" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="441" y="140" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">0</text>
+<text x="441" y="166" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="441" y="192" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="441" y="218" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="441" y="244" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">1</text>
+<text x="441" y="270" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">0</text>
+<text x="441" y="296" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.26">1</text>
+<text x="755" y="-44" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">0</text>
+<text x="755" y="-18" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="755" y="8" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="755" y="34" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">1</text>
+<text x="755" y="60" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">1</text>
+<text x="755" y="86" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">1</text>
+<text x="755" y="112" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">1</text>
+<text x="585" y="63" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.05">1</text>
+<text x="585" y="89" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.08">1</text>
+<text x="585" y="115" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.11">1</text>
+<text x="585" y="141" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.14">0</text>
+<text x="585" y="167" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.17">0</text>
+<text x="585" y="193" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.20">0</text>
+<text x="585" y="219" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.23">0</text>
+<text x="585" y="245" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.26">0</text>
+<text x="585" y="271" font-family="Menlo, Consolas, monospace" font-size="16" fill="#7fe0cf" fill-opacity="0.29">1</text>
+<text x="1040" y="594" font-family="Cambria Math, Times New Roman, serif" font-style="italic" font-size="28" fill="#cfe9ff" fill-opacity=".6">softmax(QKᵀ/√d)</text>
+</svg>

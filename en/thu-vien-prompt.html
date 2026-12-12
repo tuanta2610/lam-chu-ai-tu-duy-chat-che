@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt library | Mastering AI with Mathematical Thinking</title>
+<link rel="alternate" hreflang="vi" href="../thu-vien-prompt.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=4">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Resources · for long-term use</div>
+    <h1>Prompt library for mathematics and computer science</h1>
+    <p>Sample prompts with verification constraints built in. Replace the parts in [square brackets] with your own content – and remember: never paste exam questions or personal data.</p>
+  </div>
+
+  <div data-filter-list>
+    <input class="search" type="search" placeholder="Search prompts… (e.g. proof, code, summary)" aria-label="Search prompts">
+    <div class="filters">
+      <button type="button" class="on" data-cat="all">All</button>
+      <button type="button" data-cat="hoc">Learning concepts</button>
+      <button type="button" data-cat="giai">Problems &amp; proofs</button>
+      <button type="button" data-cat="tailieu">Documents &amp; sources</button>
+      <button type="button" data-cat="code">Programming</button>
+      <button type="button" data-cat="liemchinh">Integrity</button>
+    </div>
+    <p class="sub"><span class="count">0</span> prompts</p>
+    <div class="grid g2 filter-items">
+      <div data-cat="giai"><div class="prompt"><div class="ptitle">Check a statement before proving it</div><pre>Is the following statement true or false: [statement]? If false, give a concrete counterexample and suggest how to correct the statement. If true, prove it step by step and state every hypothesis used.</pre></div></div>
+      <div data-cat="giai"><div class="prompt"><div class="ptitle">Critique my solution</div><pre>Here is my solution to [problem]. Do not rewrite the solution. Act as a grader: point out every step that lacks justification, is wrong, or uses a hypothesis not in the problem; grade it out of 10 and explain.</pre></div></div>
+      <div data-cat="giai"><div class="prompt"><div class="ptitle">Socratic tutor</div><pre>You are a tutor who teaches with the Socratic method. I am working on this problem: [paste problem]. Do NOT give the solution. Ask me only ONE guiding question per turn. When I am wrong, tell me where, but do not fix it for me. When I finish, check each step, grade it out of 10 and give me a similar problem to practise on.</pre></div></div>
+      <div data-cat="giai"><div class="prompt"><div class="ptitle">Break the problem down</div><pre>For the problem below, FIRST only analyse it: list the hypotheses, the conclusion to prove, the relevant definitions and any implicit assumptions the problem does not state. Do not solve it yet. [paste problem]</pre></div></div>
+      <div data-cat="hoc"><div class="prompt"><div class="ptitle">Explain a concept (Role – Context – Request – Format)</div><pre>You are a teaching assistant for [course]. I am a year-[..] student and already know [background]. State the precise definition of [concept], explain it intuitively, and give one example and one counterexample with proof. Use 3 sections, LaTeX formulas, at most 350 words. State your assumptions and anything you are unsure of.</pre></div></div>
+      <div data-cat="hoc"><div class="prompt"><div class="ptitle">Test my understanding</div><pre>Ask me 3 questions in turn (easy to hard) to check whether I really understand [concept]. Ask only one question per turn, wait for my answer, then comment. Do not give the answer before I reply.</pre></div></div>
+      <div data-cat="hoc"><div class="prompt"><div class="ptitle">Generate practice exercises</div><pre>Create 5 exercises on [topic], from easy to hard, for a year-[..] student. Don’t give the answers yet. After I send my solutions, grade each one and point out errors in my reasoning.</pre></div></div>
+      <div data-cat="hoc"><div class="prompt"><div class="ptitle">Read a technical text in a foreign language</div><pre>Below is a passage from a textbook in [language]. Please (1) list the technical terms with the meanings commonly used in mathematics in [my language]; (2) translate each sentence closely; (3) mark any place where you are unsure how to translate a term. Do not add interpretation beyond the text. [paste passage]</pre></div></div>
+      <div data-cat="tailieu"><div class="prompt"><div class="ptitle">Controlled summary</div><pre>Based only on the text below, summarise it in at most [n] words. List definitions and theorems separately with all their hypotheses, each with its paragraph/page number. Do not add information that is not in the text; where something is unclear, write [unclear]. [paste text]</pre></div></div>
+      <div data-cat="tailieu"><div class="prompt"><div class="ptitle">Label the information</div><pre>For each claim in the answer above, add a label [Verified] / [Inference] / [Unclear], with a source or a way for me to check it myself.</pre></div></div>
+      <div data-cat="tailieu"><div class="prompt"><div class="ptitle">Find literature without invented sources</div><pre>Suggest directions and search keywords so I can look up [topic] on Google Scholar myself. Only name a specific document if you are sure it exists; for each document, state how sure you are. I will check the DOI myself before using it.</pre></div></div>
+      <div data-cat="code"><div class="prompt"><div class="ptitle">Debug code and still learn</div><pre>The code below produces [description] instead of [expected]. Don’t fix it for me straight away. Ask me at most 3 questions so I can find the bug myself; if I still can’t find it after that, point to the faulty line and explain why. [paste code]</pre></div></div>
+      <div data-cat="code"><div class="prompt"><div class="ptitle">Generate tests for my function</div><pre>Write a test suite (pytest) for the function below, covering normal cases, edge cases (0, empty, negative numbers, very large numbers) and one case where you think the function may be wrong. Briefly explain the purpose of each test. Do not modify the function. [paste function]</pre></div></div>
+      <div data-cat="code"><div class="prompt"><div class="ptitle">Verify a result with SymPy</div><pre>Write a Python snippet using SymPy to re-check the following result: [result to check, e.g. an integral/derivative/solution]. Only write the checking code and print the comparison; I will run it myself.</pre></div></div>
+      <div data-cat="liemchinh"><div class="prompt"><div class="ptitle">Draft an AI disclosure statement</div><pre>I used AI as follows: [honest description of tool, date, purpose, which part]. Help me write a short disclosure statement with all 4 pieces of information: tool, purpose, scope, responsibility. Do not exaggerate or downplay how much I used it.</pre></div></div>
+      <div data-cat="liemchinh"><div class="prompt"><div class="ptitle">Am I over-relying on AI?</div><pre>Here is a solution I wrote with help from AI: [paste]. Ask me 3 “why” questions about the key steps. After I answer, assess whether I really understand it or am just repeating it.</pre></div></div>
+    </div>
+    <div class="empty" style="display:none">No matching prompts.</div>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../assets/app.js?v=4"></script>
+</body>
+</html>

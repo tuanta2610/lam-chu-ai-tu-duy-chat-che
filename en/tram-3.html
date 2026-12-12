@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Station 3 · Summarise and check against the source | Mastering AI with Mathematical Thinking</title>
+<link rel="alternate" hreflang="vi" href="../tram-3.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=4">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Station 3 · 10:30 – 10:45 · Direction Đ – Cross-check</div>
+    <h1>Summarise a text with AI, then check it against the source</h1>
+    <p class="mission"><strong>Task:</strong> have AI summarise the text “The gradient descent algorithm” in at most 120 words, then check it against 8 key points to find what is Missing – Wrong – Added.</p>
+    <div class="actions"><button class="btn btn-light" type="button" id="copy-all">Copy prompt + text</button><a class="btn btn-ghost" href="#checklist">8-point checklist ↓</a></div>
+  </div>
+
+  <div class="two">
+    <div class="card"><h3>You will learn to</h3><ul class="clean">
+      <li>Spot dropped hypotheses, over-generalisation and information not in the source.</li>
+      <li>Make a habit of giving the AI the original source and checking back against it.</li></ul></div>
+    <div class="card"><h3>Alternative</h3><p>Your group may use a section (1–2 pages) of your own textbook or a paper. In that case, write your own list of key points <b>before</b> asking the AI.</p></div>
+  </div>
+
+  <section>
+    <div class="step">
+      <div class="label">Step 1</div><h3>Controlled summary prompt</h3>
+      <div class="prompt" id="p-sum"><div class="ptitle">Summary prompt</div><pre>Based only on the text below, summarise it in at most 120 words. List separately every definition and theorem with ALL of its hypotheses. Give the paragraph number for each point. Do not add information that is not in the text; where something is unclear, write [unclear].</pre></div>
+    </div>
+    <div class="step">
+      <div class="label">Step 2</div><h3>Text: The gradient descent algorithm</h3>
+      <div class="card" id="newton" style="line-height:1.75">
+        <p>(1) Training a machine learning model usually comes down to finding parameters θ that minimise a loss function f(θ). The gradient descent algorithm starts from an initial value θ₀ and iterates θₖ₊₁ = θₖ − η∇f(θₖ), where η &gt; 0 is the learning rate. The idea: the gradient points in the direction in which the function increases fastest, so a small step against the gradient decreases f.</p>
+        <p>(2) Every convergence guarantee needs hypotheses. The basic hypothesis is that f is differentiable and its gradient is Lipschitz continuous with constant L &gt; 0 (f is L-smooth): ‖∇f(x) − ∇f(y)‖ ≤ L‖x − y‖ for all x, y. Then, if the learning rate satisfies 0 &lt; η ≤ 1/L, the value f(θₖ) does not increase from one step to the next.</p>
+        <p>(3) If f is also convex and has a minimiser θ*, then for 0 &lt; η ≤ 1/L we have f(θₖ) − f(θ*) ≤ ‖θ₀ − θ*‖² / (2ηk): the error decreases at rate O(1/k). If f is not convex – like the loss of most neural networks – the theorem only guarantees that the gradient tends to 0, i.e. the iterates approach stationary points; these may be local minima or saddle points, not necessarily the global minimum.</p>
+        <p>(4) The condition η ≤ 1/L is sufficient, not necessary. For f(x) = x² we have ∇f(x) = 2x, L = 2 and xₖ₊₁ = (1 − 2η)·xₖ. The sequence converges to 0 if and only if 0 &lt; η &lt; 1; for instance η = 0.8 &gt; 1/L still converges (oscillating around 0). But if η &gt; 1 then |1 − 2η| &gt; 1 and the sequence diverges: a learning rate that is too large makes the algorithm fail even on the simplest convex function.</p>
+        <p>(5) In practice the data are huge, so stochastic gradient descent (SGD) is used: each step computes the gradient on only a small batch (mini-batch) of data. This gradient is an unbiased but noisy estimate of the true gradient; with a constant learning rate the iterates only fluctuate around the solution, and to guarantee convergence the learning rate must be decreased according to a suitable schedule.</p>
+        <p style="margin:0">(6) Finally, convergence of the algorithm only means that the loss on the training set is small. It does not guarantee that the model predicts well on new data: the model may overfit. That is why it must be evaluated on a separate test set, independent of the training data.</p>
+      </div>
+      <p style="font-size:13.5px;color:var(--muted)">Text written by the organisers for practice purposes.</p>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <div class="two">
+      <div class="card">
+        <div class="card-head"><h3 style="margin:0">8-point checklist</h3><span class="score-big" id="score">0/8</span></div>
+        <p style="color:var(--muted);font-size:14px">Tick the points the AI summary states <b>correctly and completely</b>.</p>
+        <div class="checklist" data-count="score">
+          <label><input type="checkbox"> Update rule θₖ₊₁ = θₖ − η∇f(θₖ), η is the learning rate (paragraph 1)</label>
+          <label><input type="checkbox"> Hypothesis: f differentiable, gradient Lipschitz continuous with constant L (paragraph 2)</label>
+          <label><input type="checkbox"> Hypothesis: learning rate 0 &lt; η ≤ 1/L (paragraph 2)</label>
+          <label><input type="checkbox"> Convex f: converges to the minimum at rate O(1/k) (paragraph 3)</label>
+          <label><input type="checkbox"> Non-convex f: only guarantees approach to stationary points, not necessarily the global minimum (paragraph 3)</label>
+          <label><input type="checkbox"> η ≤ 1/L is only sufficient; for f(x) = x², η &gt; 1 diverges (paragraph 4)</label>
+          <label><input type="checkbox"> SGD: noisy gradient, the learning rate must decrease to converge (paragraph 5)</label>
+          <label><input type="checkbox"> Converging on the training set does not guarantee good results on new data (paragraph 6)</label>
+        </div>
+      </div>
+      <div>
+        <div class="card tint-red"><h3>Five errors to hunt for</h3><ul class="clean">
+          <li><b>Dropped hypothesis</b> – “Gradient descent always finds the minimum”.</li>
+          <li><b>Over-generalisation</b> – from one example to every case.</li>
+          <li><b>Reversed implication</b> – writing “⇒” the wrong way round.</li>
+          <li><b>Added information</b> – history, authors, applications not in the text.</li>
+          <li><b>Wrong numbers, notation</b> – confusing ≤ with &lt;, wrong indices.</li></ul>
+          <p style="margin-top:10px"><b>Drop one hypothesis and you have changed the theorem.</b></p></div>
+        <div class="card" style="margin-top:16px"><h3>Step 3 – Ask for a fix</h3>
+          <div class="prompt light"><div class="ptitle">Sample feedback</div><pre>Your summary drops the condition on the learning rate (paragraph 2) and does not distinguish convex from non-convex functions (paragraph 3). Rewrite it, keeping the 120-word limit but stating every hypothesis.</pre></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card"><h3>Product</h3><p>Section 3 of the Compass worksheet: number of correct key points / 8 and the Missing – Wrong – Added error table.</p>
+      <div class="check"><b>Self-check:</b> all 8 points checked, at least one error recorded (or a reasoned confirmation that there is none), and the final summary keeps the learning-rate condition, distinguishes convex / non-convex, and does not claim that gradient descent always finds the global minimum.</div></div>
+  </section>
+  <div class="actions"><a class="btn btn-outline" href="tram-2.html">← Station 2</a><a class="btn btn-primary" href="tram-4.html">Station 4 →</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../assets/app.js?v=4"></script>
+<script>
+document.getElementById("copy-all").addEventListener("click", function () {
+  var t = document.querySelector("#p-sum pre").innerText.trim() + "\n\n" + document.getElementById("newton").innerText.trim();
+  window.siteCopy(t, this);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Core theory | Mastering AI with Mathematical Thinking</title>
+<link rel="alternate" hreflang="vi" href="../ly-thuyet.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=4">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <div class="page-hero">
+    <div class="kicker">Part 1 · 08:30 – 10:00 · Introduction and 4 talks</div>
+    <h1>Core theory</h1>
+    <p>A summary of the introduction and the four talks to review after the workshop. The full version is in the <a href="../files/Lam_chu_AI_Tu_duy_Toan_hoc_Tai_lieu_hoc_vien_Worksheet.docx" style="color:#fff" download>participant handbook</a> (Vietnamese).</p>
+    <div class="actions"><a class="btn btn-light btn-sm" href="#mo-dau">Intro · 5 steps</a><a class="btn btn-ghost btn-sm" href="#cong-cu">01 · AI tools</a><a class="btn btn-ghost btn-sm" href="#prompt">02 · Prompts</a><a class="btn btn-ghost btn-sm" href="#kiem-chung">03 · Verification</a><a class="btn btn-ghost btn-sm" href="#liem-chinh">04 · Integrity</a></div>
+  </div>
+
+  <section>
+    <div class="card dark-card"><div class="kicker" style="color:#7fd1be">Key message</div><h2 style="color:#fff;margin-bottom:6px">An AI answer is a conjecture, not yet a theorem</h2><p style="color:#c9d3da;margin:0">A mathematician does not use a statement before it has been proved. AI proposes → you verify (read critically, check sources, recompute, look for counterexamples) → a conclusion you can defend, understand and take responsibility for.</p></div>
+  </section>
+
+  <section id="mo-dau">
+    <div class="kicker">Introduction · 08:30 – 08:40</div>
+    <h2>Working with AI like solving a math problem</h2>
+    <div class="grid g5">
+      <div class="card"><div class="code">STEP 1 · B</div><h3>Define the problem</h3><p style="font-size:14px">What is the goal? Which hypotheses, data, constraints? What counts as a good result?</p></div>
+      <div class="card"><div class="code">STEP 2 · B</div><h3>Specify the request</h3><p style="font-size:14px">Write the prompt like a math exercise: data, conditions, output criteria.</p></div>
+      <div class="card"><div class="code">STEP 3 · B</div><h3>Work with AI</h3><p style="font-size:14px">Pick the right tool, break the problem down, iterate with purpose.</p></div>
+      <div class="card tint"><div class="code">STEP 4 · Đ</div><h3>Verify</h3><p style="font-size:14px">Counterexamples, edge cases, independent recomputation, checking sources.</p></div>
+      <div class="card tint-gold"><div class="code">STEP 5 · N · T</div><h3>Improve and own it</h3><p style="font-size:14px">Fix, explain it again yourself, cite and disclose.</p></div>
+    </div>
+    <div class="two" style="margin-top:16px">
+      <div class="card"><h3>Four habits of a mathematician</h3><ul class="clean">
+        <li><b>Decompose</b> a big problem into small, checkable steps.</li>
+        <li><b>State every hypothesis</b>, including implicit ones.</li>
+        <li><b>Choose evaluation criteria first</b>, before reading the answer.</li>
+        <li><b>Try edge cases, look for counterexamples.</b></li></ul>
+        <div class="check">Trying a few cases can only <b>refute</b>, never prove. One counterexample is enough to refute; a general claim needs a proof.</div></div>
+      <div class="card"><h3>Example: from a vague request to a well-specified problem</h3>
+        <p><span class="pill red">Vague</span> <i>“Hey AI, analyse this survey file for me.”</i></p>
+        <ul class="clean">
+          <li><b>Goal:</b> a Probability &amp; Statistics course project – do students who sleep less than 6 hours have a lower GPA than the others?</li>
+          <li><b>Data:</b> an anonymised CSV survey of 200 students: hours of sleep, GPA, year of study; 8 rows with missing values.</li>
+          <li><b>Hypotheses, constraints:</b> observational data – no causal conclusions; state how missing rows are handled.</li>
+          <li><b>Criteria:</b> difference in mean GPA between the two groups with a 95% confidence interval; state the assumptions of the test.</li>
+          <li><b>Counterexample check:</b> randomly shuffle the group labels many times (keep the GPA column fixed) and recompute the difference each time. These differences fluctuate around 0 – that is what chance alone produces. The real difference must stand out from the shuffled ones; if the shuffled differences still lean clearly to one side, the pipeline is wrong.</li>
+        </ul></div>
+    </div>
+  </section>
+
+  <section id="cong-cu">
+    <div class="kicker">Talk 01 · 08:30 – 08:55 · Direction B</div>
+    <h2>Families of AI tools for learning</h2>
+    <div class="card tint" style="margin-bottom:16px"><h3>AI predicts the next word, it does not look up the truth</h3><p style="margin:0">A large language model generates text by picking, one after another, the “tokens” with high probability given the context. Consequences: <b>fluent ≠ correct</b>; the model <b>does not know when it is wrong</b>; <b>each run can differ</b>.</p></div>
+    <div class="grid g3" style="margin-bottom:16px">
+      <div class="card"><div class="code">LINEAR ALGEBRA</div><p style="font-size:14.5px">Each word is a vector; the model is a chain of matrix multiplications; attention measures relevance with dot products.</p></div>
+      <div class="card"><div class="code">PROBABILITY &amp; STATISTICS</div><p style="font-size:14.5px">The model learns the distribution of the next token; an answer is a random sample, so each run can differ.</p></div>
+      <div class="card"><div class="code">OPTIMISATION</div><p style="font-size:14.5px">Training minimises a loss function with gradients: θ ← θ − η∇L(θ). The model optimises plausibility, not correctness.</p></div>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Family</th><th>Examples</th><th>Good for</th><th>Known limitations</th><th>Verify with</th></tr></thead>
+      <tbody>
+        <tr><td class="first">Chat assistants</td><td>ChatGPT, Gemini, Claude, Copilot</td><td>Explanations, hints, revision, critique</td><td>Invented details; logical jumps; going along with the question</td><td>Re-solve yourself; try special cases; ask for counterexamples</td></tr>
+        <tr><td class="first">Coding assistants</td><td>GitHub Copilot, Cursor, Claude Code, Codex</td><td>Writing, reading, debugging code; generating tests</td><td>Code runs but the logic is wrong; non-existent functions; security holes</td><td>Run tests, read every line, try edge-case data</td></tr>
+        <tr><td class="first">Research &amp; synthesis</td><td>Perplexity, NotebookLM, Elicit, Consensus, Semantic Scholar</td><td>Finding literature with citations; Q&amp;A over your own documents</td><td>Citations that don’t match; unreliable sources</td><td>Open the original source, check the DOI</td></tr>
+        <tr><td class="first">Language learning</td><td>ELSA Speak, Duolingo, voice mode</td><td>Speaking practice, writing feedback, reading English texts</td><td>Unnatural phrasing; wrong technical terms</td><td>Dictionaries, textbooks, native speakers</td></tr>
+        <tr><td class="first">Specialised computation</td><td>Wolfram|Alpha, SymPy, GeoGebra, Lean</td><td>Exact symbolic and numeric results; formal proofs</td><td>Wrong if the problem is entered wrongly; hard to interpret</td><td>Check the input; compare with an estimate</td></tr>
+      </tbody></table></div>
+    <h3 style="margin-top:24px">Five common kinds of error</h3>
+    <div class="grid g5" id="five">
+      <div class="card tint-red"><h3>Hallucination</h3><p style="font-size:14px">Invented theorems, formulas, data – very convincing.</p></div>
+      <div class="card tint-red"><h3>Fake citations</h3><p style="font-size:14px">Titles, authors, DOIs that look real but do not exist.</p></div>
+      <div class="card tint-red"><h3>Calculation errors &amp; jumps</h3><p style="font-size:14px">Wrong signs, constants; skipped key steps.</p></div>
+      <div class="card tint-gold"><h3>Going along with you</h3><p style="font-size:14px">Accepts false premises, changes its mind when challenged.</p></div>
+      <div class="card tint-red"><h3>Limits &amp; privacy</h3><p style="font-size:14px">Knowledge has a cut-off date; pasted data may be stored.</p></div>
+    </div>
+    <div class="card" style="margin-top:16px"><h3>Example: AI can “prove” a false statement</h3><p>Prompt <i>“Prove that every prime number is odd.”</i> – a rigorous reply must point out the counterexample <b>p = 2</b> and correct it to “every prime greater than 2 is odd”.</p><div class="check" style="margin-top:8px"><b>Lesson:</b> ask “Is this statement true or false?” before asking for a proof.</div></div>
+  </section>
+
+  <section id="prompt">
+    <div class="kicker">Talk 02 · 08:55 – 09:20 · Direction B</div>
+    <h2>The structure of an effective prompt</h2>
+    <p class="sub">A prompt is a problem statement: a vague statement gets a vague solution.</p>
+    <div class="grid g4">
+      <div class="card"><span class="letter">R</span><h3 style="margin-top:10px">Role</h3><p>Who should the AI be? · <i>theoretical frame</i></p><p style="font-size:14px;color:var(--muted)"><i>“You are a rigorous, patient Calculus teaching assistant.”</i></p></div>
+      <div class="card"><span class="letter">C</span><h3 style="margin-top:10px">Context</h3><p>Who are you, what do you know? · <i>hypotheses</i></p><p style="font-size:14px;color:var(--muted)"><i>“First-year student, has studied limits and continuous functions.”</i></p></div>
+      <div class="card"><span class="letter">R</span><h3 style="margin-top:10px">Request</h3><p>What exactly must be done? · <i>conclusion to reach</i></p><p style="font-size:14px;color:var(--muted)"><i>“Definition, relation to continuity, one counterexample with proof.”</i></p></div>
+      <div class="card"><span class="letter">F</span><h3 style="margin-top:10px">Format</h3><p>How should it be presented? · <i>form of the solution</i></p><p style="font-size:14px;color:var(--muted)"><i>“3 sections, LaTeX formulas, ≤ 350 words.”</i></p></div>
+    </div>
+    <p style="font-size:13.5px;color:var(--muted);margin-top:8px">In the Vietnamese materials this structure is called V – B – Y – Đ (Vai trò – Bối cảnh – Yêu cầu – Định dạng).</p>
+    <div class="card tint-gold" style="margin-top:16px"><b>+ Verification constraint = criterion for a correct solution:</b> “State your assumptions. Mark anything you are unsure of. Do not invent sources – if you don’t know, say you don’t know.”</div>
+    <div class="prompt" style="margin-top:16px"><div class="ptitle">Complete sample prompt</div><pre>You are a teaching assistant for Calculus 1, rigorous but easy to follow. I am a first-year student in the Faculty of Mathematics and Computer Science; I have studied limits and continuous functions but I do not see why differentiability is stronger than continuity. Please (1) state the definition of the derivative as a limit; (2) prove that differentiability implies continuity; (3) give a function that is continuous but not differentiable at a point, and prove it. Use 3 sections with headings, write formulas in LaTeX, at most 350 words. State every assumption; if you are unsure at any step, say so. At the end, re-check the counterexample.</pre></div>
+    <div class="card" style="margin-top:16px"><h3>Is there a “standard” prompt?</h3><p style="margin:0">There is no standard prompt, only a prompt that fits the problem. <b>Constrain tightly</b> the goal and the checking criteria when the answer can be verified, the format is fixed, or the result goes into graded work. <b>Let the AI propose</b> when you are looking for an approach and don’t yet know the best option: “Before doing anything, propose 3 approaches with pros and cons. Don’t start until I choose.” Cut the pleasantries, never the hypotheses.</p></div>
+    <div class="two" style="margin-top:16px">
+      <div class="card"><h3>Refine over several rounds</h3><ol class="steps-list"><li>Ask with a structured prompt</li><li>Read the answer critically, like grading</li><li>Point out specific errors: which sentence, which step</li><li>Ask for a fix, add constraints</li><li>Verify independently – repeat if needed</li></ol></div>
+      <div class="prompt"><div class="ptitle">Learn, don’t copy · Socratic tutor</div><pre>You are a tutor who teaches with the Socratic method. I am working on this problem: [paste problem].
+
+Do NOT give the solution. Ask me only ONE guiding question per turn. When I am wrong, tell me where, but do not fix it for me.
+
+When I finish, check each step, grade it out of 10 and give me a similar problem to practise on.</pre></div>
+    </div>
+  </section>
+
+  <section id="kiem-chung">
+    <div class="kicker">Talk 03 · 09:20 – 09:40 · Direction Đ</div>
+    <h2>Summarising, extracting key points and cross-checking</h2>
+    <div class="grid g4">
+      <div class="card"><div class="code">STEP 1</div><h3>Provide the source</h3><p style="font-size:14.5px">Paste the text or upload the file. Don’t let the AI “remember” the document.</p></div>
+      <div class="card"><div class="code">STEP 2</div><h3>Summarise with locations</h3><p style="font-size:14.5px">Each point cites the page, section or paragraph in the source.</p></div>
+      <div class="card"><div class="code">STEP 3</div><h3>Extract the structure</h3><p style="font-size:14.5px">Definitions, theorems with all hypotheses, examples, formulas.</p></div>
+      <div class="card"><div class="code">STEP 4</div><h3>Check against the source</h3><p style="font-size:14.5px">Mark what is Missing – Wrong – Added.</p></div>
+    </div>
+    <h3 style="margin-top:24px">Three layers of verification</h3>
+    <div class="grid">
+      <div class="card tint"><b>Layer 1 · Internal consistency.</b> Does each step follow? Are notation, indices and units consistent? Does the conclusion answer the question?</div>
+      <div class="card tint"><b>Layer 2 · Check the sources.</b> Is the claim in the original document? Does the source exist, is it reputable, the right version? Does the citation match the content?</div>
+      <div class="card" style="background:var(--teal);color:#fff;border:0"><b>Layer 3 · Independent check.</b> Recompute with another tool, run code, try n = 0, 1, 2, look for counterexamples, ask a second AI tool. Note: trying a few cases can only refute, never prove.</div>
+    </div>
+    <div class="two" style="margin-top:16px">
+      <div class="card"><h3>Checking a citation</h3><ol class="steps-list"><li>Search the exact title on <a href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar</a> or <a href="https://www.semanticscholar.org" target="_blank" rel="noopener">Semantic Scholar</a></li><li>Paste the DOI into <a href="https://doi.org" target="_blank" rel="noopener">doi.org</a> – right paper, authors, year?</li><li>Read at least the abstract</li><li>Cite the paper you read, never “according to ChatGPT”</li></ol></div>
+      <div class="card"><h3>Labelling information</h3><p><span class="pill">Verified</span> checked against a source or recomputed independently – may be used.</p><p><span class="pill gold">Inference</span> plausible but unchecked – use only when clearly marked as an assumption.</p><p><span class="pill red">Unclear</span> no evidence – do not use.</p></div>
+    </div>
+  </section>
+
+  <section id="liem-chinh">
+    <div class="kicker">Talk 04 · 09:40 – 10:00 · Directions N and T</div>
+    <h2>Regulations and academic integrity when using AI</h2>
+    <div class="card tint-gold" style="margin-bottom:16px"><b>Applicable rules:</b> what follows are general good-practice principles. Always check the current regulations of the University/Faculty and each course syllabus; where official documents say otherwise, they take precedence.</div>
+    <div class="grid g4">
+      <div class="card"><h3>Assignments</h3><p style="font-size:14.5px">Follow the course syllabus and the lecturer’s instructions. If you use AI, disclose it.</p></div>
+      <div class="card"><h3>Essays</h3><p style="font-size:14.5px">Disclose the tool, purpose and parts where it was used. Cite every source you read. Keep the conversation.</p></div>
+      <div class="card"><h3>Theses</h3><p style="font-size:14.5px">Agree in advance with your supervisor; disclose; be able to defend every part.</p></div>
+      <div class="card tint-red"><h3>Exams, tests</h3><p style="font-size:14.5px">No AI unless explicitly allowed – otherwise it breaches exam rules.</p></div>
+    </div>
+    <div class="two" style="margin-top:16px">
+      <div class="card"><h3>AI plagiarism: four forms</h3><ul class="clean"><li>Submitting AI-generated content as your own</li><li>Using AI at a level that requires disclosure without disclosing</li><li>Citing sources suggested by AI that you have not checked or read</li><li>Using AI to paraphrase in order to “beat” plagiarism checkers</li></ul><div class="check">“AI detectors” can produce false alarms. The best evidence is the <b>process</b>: drafts, edit history, conversations, the ability to explain your work again.</div></div>
+      <div>
+        <div class="prompt light"><div class="ptitle">APA 7 citation</div><pre>Tool developer. (Year). Tool name (version) [Large language model]. URL
+
+Illustrative example: OpenAI. (2026). ChatGPT (10 December 2026 version) [Large language model]. https://chatgpt.com</pre></div>
+        <div class="prompt"><div class="ptitle">Disclosure template</div><pre>I used [tool name, version] on [date] to [specific purpose] in [which part of the work]. I checked, edited and take full responsibility for the final content. The main prompts are attached in [appendix].</pre></div>
+      </div>
+    </div>
+    <div class="card dark-card" style="margin-top:16px"><div class="kicker" style="color:#7fd1be">Direction T – Autonomy</div><h3>The biggest risk: the illusion that you have understood</h3>
+      <div class="grid g4" style="margin-top:10px">
+        <div><b style="color:#d9a441">Try alone for 15–20 minutes first</b><p style="color:#c9d3da;font-size:14px">Ask for a hint before asking for a solution.</p></div>
+        <div><b style="color:#d9a441">Use AI to check you</b><p style="color:#c9d3da;font-size:14px">Give your own solution to the AI for critique.</p></div>
+        <div><b style="color:#d9a441">Explain it again</b><p style="color:#c9d3da;font-size:14px">The Feynman technique – in your own words.</p></div>
+        <div><b style="color:#d9a441">Have AI-free sessions</b><p style="color:#c9d3da;font-size:14px">Practise under exam conditions to measure your real ability.</p></div>
+      </div>
+      <p style="color:#fff;margin:6px 0 0"><i>“If AI disappeared tomorrow, could I redo this work myself?”</i></p></div>
+    <div class="card" style="margin-top:16px"><h3>The industry view · from an FPT Software expert</h3><p style="margin:0">AI-written code must still be reviewed and tested · never put source code or customer data into unapproved tools · whoever signs the commit is responsible · the ability to frame problems, design and verify matters more and more.</p></div>
+  </section>
+  <div class="actions"><a class="btn btn-primary" href="tram-1.html">Go to the practice: Station 1 →</a></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../assets/app.js?v=4"></script>
+</body>
+</html>
