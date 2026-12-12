@@ -63,8 +63,8 @@
   var footer = document.getElementById("site-footer");
   if (footer) {
     footer.innerHTML = '<div class="wrap notebar">' + T(
-      "Khoa Toán – Tin học, Trường Đại học Khoa học tự nhiên, ĐHQG-HCM · Chương trình tập huấn “Làm chủ Trí tuệ nhân tạo bằng Tư duy Toán học”, 08:30 – 11:00, 13/12/2026. Quy tắc: không đưa thông tin cá nhân, đề thi hay dữ liệu chưa công bố vào công cụ AI; luôn đối chiếu với quy định hiện hành của Trường/Khoa và đề cương học phần.",
-      "Faculty of Mathematics &amp; Computer Science, University of Science, VNU-HCM · Student workshop “Mastering Artificial Intelligence with Mathematical Thinking”, 08:30 – 11:00, 13 Dec 2026. Rules: never put personal data, exam questions or unpublished data into AI tools; always check the current regulations of the University/Faculty and each course syllabus.") + "</div>";
+      "Khoa Toán – Tin học, Trường Đại học Khoa học tự nhiên, ĐHQG-HCM · Chương trình tập huấn “Làm chủ AI bằng Tư duy Toán học”, 08:30 – 11:00, 13/12/2026. Quy tắc: không đưa thông tin cá nhân, đề thi hay dữ liệu chưa công bố vào công cụ AI; luôn đối chiếu với quy định hiện hành của Trường/Khoa và đề cương học phần.",
+      "Faculty of Mathematics &amp; Computer Science, University of Science, VNU-HCM · Student workshop “Mastering AI with Mathematical Thinking”, 08:30 – 11:00, 13 Dec 2026. Rules: never put personal data, exam questions or unpublished data into AI tools; always check the current regulations of the University/Faculty and each course syllabus.") + "</div>";
   }
 
   // ---------- toast ----------

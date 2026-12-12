@@ -1,4 +1,4 @@
-# Website tập huấn "Làm chủ Trí tuệ nhân tạo bằng Tư duy Toán học"
+# Website tập huấn "Làm chủ AI bằng Tư duy Toán học"
 
 Website tĩnh (HTML/CSS/JS thuần, không cần build) cho buổi tập huấn sinh viên Khoa Toán – Tin học, 13/12/2026.
 
